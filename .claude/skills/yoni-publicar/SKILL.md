@@ -11,3 +11,6 @@ description: Agente 4 de Yoni. Programa en Metricool los vídeos aprobados, solo
 4. **Texto:** una frase que complete la situación, sin explicar el chiste, y de 2 a 4 etiquetas. Sin enlaces y sin vender nada.
 5. Reel, Short, TikTok y reel de Facebook con el mismo vídeo. Marca el contenido como generado con IA donde la red lo pida.
 6. Lee después lo programado con `getScheduledPosts`: cuenta, hora, texto y vídeo. Solo entonces, `Programado`.
+
+**Enlace del vídeo:** copia el MP4 a `media/<año>-W<semana>/`, súbelo a `main` y usa su dirección de `raw.githubusercontent.com`.
+Metricool guarda su propia copia: compara su `shasum` con el original. Antes de programar, `getScheduledPosts` para no duplicar.
