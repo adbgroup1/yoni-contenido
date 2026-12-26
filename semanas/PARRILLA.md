@@ -4,4 +4,4 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 
 | ID | Título | Serie | Estado | Fecha | Nota |
 |---|---|---|---|---|---|
-| V01 | ¿Te gusta cómo ha quedado? | Por dentro | Producción | | Terminado; espera la opinión de Andrés sobre el estilo |
+| V01 | ¿Te gusta cómo ha quedado? | Por dentro | Aprobado | | Estilo aprobado por Andrés el 26 dic |
