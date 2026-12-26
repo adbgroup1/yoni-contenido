@@ -1,0 +1,42 @@
+{
+ "nota": "SIEMPRE español de España. Yoni = su voz interior (solo se oye por dentro; no mueve la boca). Se generan en la web de ElevenLabs con eleven_v4: una toma por personaje, frases separadas por [long pause], y se parten con scripts/cortar-voz.mjs. Los IDs no son secretos; faltan los de Tony y Olivia.",
+ "modelo": "eleven_v4",
+ "ajustes": {
+  "stability": 0.6,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "speed": 1.0
+ },
+ "personajes": {
+  "yoni": {
+   "id": null,
+   "nombre": "Tony - Expressive, Fast and Spontaneous"
+  },
+  "peluquera": {
+   "id": null,
+   "nombre": "Olivia - Friendly & Natural"
+  },
+  "dani": {
+   "id": null,
+   "say": "Eddy (Spanish (Spain))"
+  },
+  "marta": {
+   "id": null,
+   "say": "Mónica"
+  },
+  "madre": {
+   "id": null,
+   "say": "Shelley (Spanish (Spain))"
+  },
+  "jefe": {
+   "id": null,
+   "say": "Rocko (Spanish (Spain))"
+  },
+  "narrador": {
+   "id": "WWVK6dYMrl0ZHnHT7cRj",
+   "nombre": "Alejandro Castellanos (España)",
+   "say": "Reed (Spanish (Spain))",
+   "nota": "Ya no se usa: el narrador documental se retiró el 26 dic 2026"
+  }
+ }
+}

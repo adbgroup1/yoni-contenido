@@ -1,0 +1,5 @@
+{ "id": "PRUEBA", "escenas": [
+ { "id": "a", "texto": "El joven español ante la pregunta más peligrosa." },
+ { "id": "b", "quien": "dani", "texto": "¿Una y a casa?" },
+ { "id": "c" },
+ { "id": "d", "texto": "No ha sido una." } ] }

@@ -1,0 +1,141 @@
+{
+ "musica": {
+  "carton": {
+   "archivo": "musica/carton.wav",
+   "db": -21,
+   "pico": -3.1
+  },
+  "documental": {
+   "archivo": "musica/documental.wav",
+   "db": -16.2,
+   "pico": -3.1
+  },
+  "tension": {
+   "archivo": "musica/tension.wav",
+   "db": -15.9,
+   "pico": -3.1
+  },
+  "travesura": {
+   "archivo": "musica/travesura.wav",
+   "db": -17.1,
+   "pico": -3.1
+  }
+ },
+ "sfx": {
+  "alegre": {
+   "archivo": "sfx/alegre.wav",
+   "db": -17.4,
+   "pico": -1
+  },
+  "caida": {
+   "archivo": "sfx/caida.wav",
+   "db": -4.3,
+   "pico": -1
+  },
+  "carton": {
+   "archivo": "sfx/carton.wav",
+   "db": -17.3,
+   "pico": -1
+  },
+  "contador": {
+   "archivo": "sfx/contador.wav",
+   "db": -13,
+   "pico": -1
+  },
+  "cuerda": {
+   "archivo": "sfx/cuerda.wav",
+   "db": -19.5,
+   "pico": -1
+  },
+  "entra": {
+   "archivo": "sfx/entra.wav",
+   "db": -15.2,
+   "pico": -1
+  },
+  "fuera": {
+   "archivo": "sfx/fuera.wav",
+   "db": -14.2,
+   "pico": -1
+  },
+  "golpe": {
+   "archivo": "sfx/golpe.wav",
+   "db": -12.8,
+   "pico": -1
+  },
+  "grillos": {
+   "archivo": "sfx/grillos.wav",
+   "db": -8.4,
+   "pico": -1
+  },
+  "lluvia": {
+   "archivo": "sfx/lluvia.wav",
+   "db": -15.8,
+   "pico": -1
+  },
+  "muelle": {
+   "archivo": "sfx/muelle.wav",
+   "db": -10.8,
+   "pico": -1
+  },
+  "notificacion": {
+   "archivo": "sfx/notificacion.mp3",
+   "db": -17.7,
+   "pico": -4.5
+  },
+  "papel": {
+   "archivo": "sfx/papel.wav",
+   "db": -30.5,
+   "pico": -1
+  },
+  "parpadeo": {
+   "archivo": "sfx/parpadeo.wav",
+   "db": -11.7,
+   "pico": -1
+  },
+  "pasos": {
+   "archivo": "sfx/pasos.wav",
+   "db": -17.9,
+   "pico": -1
+  },
+  "pop": {
+   "archivo": "sfx/pop.wav",
+   "db": -11.5,
+   "pico": -1
+  },
+  "rayon": {
+   "archivo": "sfx/rayon.wav",
+   "db": -18.5,
+   "pico": -1
+  },
+  "remate": {
+   "archivo": "sfx/remate.wav",
+   "db": -14.5,
+   "pico": -1
+  },
+  "tictac": {
+   "archivo": "sfx/tictac.wav",
+   "db": -19.5,
+   "pico": -1
+  },
+  "timbre": {
+   "archivo": "sfx/timbre.wav",
+   "db": -11.6,
+   "pico": -1
+  },
+  "toc": {
+   "archivo": "sfx/toc.wav",
+   "db": -14.9,
+   "pico": -1
+  },
+  "triste": {
+   "archivo": "sfx/triste.wav",
+   "db": -6.7,
+   "pico": -1
+  },
+  "vibra": {
+   "archivo": "sfx/vibra.wav",
+   "db": -3.7,
+   "pico": -1
+  }
+ }
+}

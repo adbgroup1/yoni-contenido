@@ -1,0 +1,539 @@
+{
+ "p1": {
+  "quien": "peluquera",
+  "texto": "¡Listo! ¿Qué te parece?",
+  "archivo": "p1.wav",
+  "segundos": 1.65,
+  "palabras": [
+   {
+    "t": "¡Listo!",
+    "inicio": 0.04,
+    "fin": 0.41
+   },
+   {
+    "t": "¿Qué",
+    "inicio": 0.41,
+    "fin": 0.56
+   },
+   {
+    "t": "te",
+    "inicio": 0.56,
+    "fin": 1.09
+   },
+   {
+    "t": "parece?",
+    "inicio": 1.09,
+    "fin": 1.54
+   }
+  ]
+ },
+ "p2": {
+  "quien": "peluquera",
+  "texto": "¿Te corto un poquito más?",
+  "archivo": "p2.wav",
+  "segundos": 1.17,
+  "palabras": [
+   {
+    "t": "¿Te",
+    "inicio": 0.04,
+    "fin": 0.19
+   },
+   {
+    "t": "corto",
+    "inicio": 0.19,
+    "fin": 0.44
+   },
+   {
+    "t": "un",
+    "inicio": 0.44,
+    "fin": 0.57
+   },
+   {
+    "t": "poquito",
+    "inicio": 0.57,
+    "fin": 0.89
+   },
+   {
+    "t": "más?",
+    "inicio": 0.89,
+    "fin": 1.05
+   }
+  ]
+ },
+ "p3": {
+  "quien": "peluquera",
+  "texto": "Son veinticinco euros.",
+  "archivo": "p3.wav",
+  "segundos": 1.55,
+  "palabras": [
+   {
+    "t": "Son",
+    "inicio": 0.04,
+    "fin": 0.27
+   },
+   {
+    "t": "veinticinco",
+    "inicio": 0.27,
+    "fin": 1.04
+   },
+   {
+    "t": "euros.",
+    "inicio": 1.04,
+    "fin": 1.44
+   }
+  ]
+ },
+ "p4": {
+  "quien": "peluquera",
+  "texto": "¿Te apunto para el mes que viene?",
+  "archivo": "p4.wav",
+  "segundos": 1.53,
+  "palabras": [
+   {
+    "t": "¿Te",
+    "inicio": 0.06,
+    "fin": 0.17
+   },
+   {
+    "t": "apunto",
+    "inicio": 0.17,
+    "fin": 0.55
+   },
+   {
+    "t": "para",
+    "inicio": 0.55,
+    "fin": 0.76
+   },
+   {
+    "t": "el",
+    "inicio": 0.76,
+    "fin": 0.87
+   },
+   {
+    "t": "mes",
+    "inicio": 0.87,
+    "fin": 1.06
+   },
+   {
+    "t": "que",
+    "inicio": 1.06,
+    "fin": 1.21
+   },
+   {
+    "t": "viene?",
+    "inicio": 1.21,
+    "fin": 1.41
+   }
+  ]
+ },
+ "y1": {
+  "quien": "yoni",
+  "texto": "No.",
+  "archivo": "y1.wav",
+  "segundos": 0.49,
+  "palabras": [
+   {
+    "t": "No.",
+    "inicio": 0.05,
+    "fin": 0.32
+   }
+  ]
+ },
+ "y2": {
+  "quien": "yoni",
+  "texto": "No, no, no. ¡Me falta un trozo de cabeza!",
+  "archivo": "y2.wav",
+  "segundos": 2.8,
+  "palabras": [
+   {
+    "t": "No,",
+    "inicio": 0.04,
+    "fin": 0.21
+   },
+   {
+    "t": "no,",
+    "inicio": 0.21,
+    "fin": 0.39
+   },
+   {
+    "t": "no.",
+    "inicio": 0.39,
+    "fin": 0.56
+   },
+   {
+    "t": "¡Me",
+    "inicio": 0.56,
+    "fin": 0.74
+   },
+   {
+    "t": "falta",
+    "inicio": 0.74,
+    "fin": 1.49
+   },
+   {
+    "t": "un",
+    "inicio": 1.49,
+    "fin": 1.7
+   },
+   {
+    "t": "trozo",
+    "inicio": 1.7,
+    "fin": 2.07
+   },
+   {
+    "t": "de",
+    "inicio": 2.07,
+    "fin": 2.28
+   },
+   {
+    "t": "cabeza!",
+    "inicio": 2.28,
+    "fin": 2.68
+   }
+  ]
+ },
+ "y3": {
+  "quien": "yoni",
+  "texto": "Díselo. Con educación, pero díselo. A la de tres. Uno, dos...",
+  "archivo": "y3.wav",
+  "segundos": 5.42,
+  "palabras": [
+   {
+    "t": "Díselo.",
+    "inicio": 0.04,
+    "fin": 0.97
+   },
+   {
+    "t": "Con",
+    "inicio": 0.97,
+    "fin": 1.16
+   },
+   {
+    "t": "educación,",
+    "inicio": 1.16,
+    "fin": 1.62
+   },
+   {
+    "t": "pero",
+    "inicio": 1.62,
+    "fin": 2.08
+   },
+   {
+    "t": "díselo.",
+    "inicio": 2.08,
+    "fin": 3.09
+   },
+   {
+    "t": "A",
+    "inicio": 3.09,
+    "fin": 3.25
+   },
+   {
+    "t": "la",
+    "inicio": 3.25,
+    "fin": 3.44
+   },
+   {
+    "t": "de",
+    "inicio": 3.44,
+    "fin": 4.12
+   },
+   {
+    "t": "tres.",
+    "inicio": 4.12,
+    "fin": 4.9
+   },
+   {
+    "t": "Uno,",
+    "inicio": 4.9,
+    "fin": 5.12
+   },
+   {
+    "t": "dos...",
+    "inicio": 5.12,
+    "fin": 5.31
+   }
+  ]
+ },
+ "y4": {
+  "quien": "yoni",
+  "texto": "¿Y ese pulgar? ¿Quién ha levantado ese pulgar?",
+  "archivo": "y4.wav",
+  "segundos": 2.44,
+  "palabras": [
+   {
+    "t": "¿Y",
+    "inicio": 0.04,
+    "fin": 0.12
+   },
+   {
+    "t": "ese",
+    "inicio": 0.12,
+    "fin": 0.29
+   },
+   {
+    "t": "pulgar?",
+    "inicio": 0.29,
+    "fin": 0.6
+   },
+   {
+    "t": "¿Quién",
+    "inicio": 0.6,
+    "fin": 1.35
+   },
+   {
+    "t": "ha",
+    "inicio": 1.35,
+    "fin": 1.48
+   },
+   {
+    "t": "levantado",
+    "inicio": 1.48,
+    "fin": 1.86
+   },
+   {
+    "t": "ese",
+    "inicio": 1.86,
+    "fin": 2.03
+   },
+   {
+    "t": "pulgar?",
+    "inicio": 2.03,
+    "fin": 2.3
+   }
+  ]
+ },
+ "y5": {
+  "quien": "yoni",
+  "texto": "Ni se te ocurra.",
+  "archivo": "y5.wav",
+  "segundos": 1.27,
+  "palabras": [
+   {
+    "t": "Ni",
+    "inicio": 0.04,
+    "fin": 0.24
+   },
+   {
+    "t": "se",
+    "inicio": 0.24,
+    "fin": 0.45
+   },
+   {
+    "t": "te",
+    "inicio": 0.45,
+    "fin": 0.78
+   },
+   {
+    "t": "ocurra.",
+    "inicio": 0.78,
+    "fin": 1.15
+   }
+  ]
+ },
+ "y6": {
+  "quien": "yoni",
+  "texto": "¿Por qué digo que sí? ¡Para, cabeza! ¡Para!",
+  "archivo": "y6.wav",
+  "segundos": 2.41,
+  "palabras": [
+   {
+    "t": "¿Por",
+    "inicio": 0.04,
+    "fin": 0.29
+   },
+   {
+    "t": "qué",
+    "inicio": 0.29,
+    "fin": 0.44
+   },
+   {
+    "t": "digo",
+    "inicio": 0.44,
+    "fin": 0.69
+   },
+   {
+    "t": "que",
+    "inicio": 0.69,
+    "fin": 1.17
+   },
+   {
+    "t": "sí?",
+    "inicio": 1.17,
+    "fin": 1.28
+   },
+   {
+    "t": "¡Para,",
+    "inicio": 1.28,
+    "fin": 1.58
+   },
+   {
+    "t": "cabeza!",
+    "inicio": 1.58,
+    "fin": 2.06
+   },
+   {
+    "t": "¡Para!",
+    "inicio": 2.06,
+    "fin": 2.3
+   }
+  ]
+ },
+ "y7": {
+  "quien": "yoni",
+  "texto": "Vale. Ya no tengo lado derecho.",
+  "archivo": "y7.wav",
+  "segundos": 2.51,
+  "palabras": [
+   {
+    "t": "Vale.",
+    "inicio": 0.4,
+    "fin": 0.61
+   },
+   {
+    "t": "Ya",
+    "inicio": 0.61,
+    "fin": 1.37
+   },
+   {
+    "t": "no",
+    "inicio": 1.37,
+    "fin": 1.51
+   },
+   {
+    "t": "tengo",
+    "inicio": 1.51,
+    "fin": 1.78
+   },
+   {
+    "t": "lado",
+    "inicio": 1.78,
+    "fin": 2
+   },
+   {
+    "t": "derecho.",
+    "inicio": 2,
+    "fin": 2.39
+   }
+  ]
+ },
+ "y8": {
+  "quien": "yoni",
+  "texto": "Le he dejado cinco de propina.",
+  "archivo": "y8.wav",
+  "segundos": 1.75,
+  "palabras": [
+   {
+    "t": "Le",
+    "inicio": 0.05,
+    "fin": 0.2
+   },
+   {
+    "t": "he",
+    "inicio": 0.2,
+    "fin": 0.36
+   },
+   {
+    "t": "dejado",
+    "inicio": 0.36,
+    "fin": 0.69
+   },
+   {
+    "t": "cinco",
+    "inicio": 0.69,
+    "fin": 1.01
+   },
+   {
+    "t": "de",
+    "inicio": 1.01,
+    "fin": 1.17
+   },
+   {
+    "t": "propina.",
+    "inicio": 1.17,
+    "fin": 1.63
+   }
+  ]
+ },
+ "y9": {
+  "quien": "yoni",
+  "texto": "A esta peluquería no vuelvo en mi vida.",
+  "archivo": "y9.wav",
+  "segundos": 2.07,
+  "palabras": [
+   {
+    "t": "A",
+    "inicio": 0.05,
+    "fin": 0.15
+   },
+   {
+    "t": "esta",
+    "inicio": 0.15,
+    "fin": 0.47
+   },
+   {
+    "t": "peluquería",
+    "inicio": 0.47,
+    "fin": 0.93
+   },
+   {
+    "t": "no",
+    "inicio": 0.93,
+    "fin": 1.08
+   },
+   {
+    "t": "vuelvo",
+    "inicio": 1.08,
+    "fin": 1.41
+   },
+   {
+    "t": "en",
+    "inicio": 1.41,
+    "fin": 1.56
+   },
+   {
+    "t": "mi",
+    "inicio": 1.56,
+    "fin": 1.71
+   },
+   {
+    "t": "vida.",
+    "inicio": 1.71,
+    "fin": 1.94
+   }
+  ]
+ },
+ "y10": {
+  "quien": "yoni",
+  "texto": "El jueves a las cinco.",
+  "archivo": "y10.wav",
+  "segundos": 1.22,
+  "palabras": [
+   {
+    "t": "El",
+    "inicio": 0.04,
+    "fin": 0.16
+   },
+   {
+    "t": "jueves",
+    "inicio": 0.16,
+    "fin": 0.49
+   },
+   {
+    "t": "a",
+    "inicio": 0.49,
+    "fin": 0.58
+   },
+   {
+    "t": "las",
+    "inicio": 0.58,
+    "fin": 0.73
+   },
+   {
+    "t": "cinco.",
+    "inicio": 0.73,
+    "fin": 1.04
+   }
+  ]
+ }
+}

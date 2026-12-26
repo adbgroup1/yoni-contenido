@@ -1,0 +1,384 @@
+{
+ "id": "V01",
+ "titulo": "¿Te gusta cómo ha quedado?",
+ "serie": "Por dentro",
+ "APUESTA": "Microapuro universal con voz interior (patrón de frangonzalezanimation, 281.700 me gusta, y triple.estresso, 46.100). Se lo mandas a quien siempre dice «sí, sí, perfecto» en la peluquería. Se quedan porque cada pregunta empeora el corte y el cuerpo de Yoni le traiciona.",
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/pelu.mp3",
+   "quien": "peluquera",
+   "frases": [
+    [
+     "p1",
+     "¡Listo! ¿Qué te parece?"
+    ],
+    [
+     "p2",
+     "¿Te corto un poquito más?"
+    ],
+    [
+     "p3",
+     "Son veinticinco euros."
+    ],
+    [
+     "p4",
+     "¿Te apunto para el mes que viene?"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/yoni-b.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "No."
+    ],
+    [
+     "y2",
+     "No, no, no. ¡Me falta un trozo de cabeza!"
+    ],
+    [
+     "y3",
+     "Díselo. Con educación, pero díselo. A la de tres. Uno, dos..."
+    ],
+    [
+     "y4",
+     "¿Y ese pulgar? ¿Quién ha levantado ese pulgar?"
+    ],
+    [
+     "y5",
+     "Ni se te ocurra."
+    ],
+    [
+     "y6",
+     "¿Por qué digo que sí? ¡Para, cabeza! ¡Para!"
+    ],
+    [
+     "y7",
+     "Vale. Ya no tengo lado derecho."
+    ],
+    [
+     "y8",
+     "Le he dejado cinco de propina."
+    ],
+    [
+     "y9",
+     "A esta peluquería no vuelvo en mi vida."
+    ],
+    [
+     "y10",
+     "El jueves a las cinco."
+    ]
+   ]
+  }
+ ],
+ "fondo": "peluqueria",
+ "reparto": {
+  "yoni": "peluqueria",
+  "otro": "peluquera"
+ },
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "cam": "medio",
+   "yoni": "corte1",
+   "otro": "espejo",
+   "musica": "travesura"
+  },
+  {
+   "voz": "y1",
+   "antes": 0.55,
+   "despues": 0.15,
+   "cam": "cara",
+   "yoni": "corte1",
+   "otro": "espejo",
+   "muda": true,
+   "empuja": 1.12,
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ],
+    [
+     0.3,
+     "parpadeo"
+    ]
+   ]
+  },
+  {
+   "voz": "y2",
+   "cam": "ojo",
+   "yoni": "corte1",
+   "otro": "espejo",
+   "yoniMov": "tiembla",
+   "empuja": 1.15,
+   "musica": "tension",
+   "sacude": 1.3,
+   "sfx": [
+    [
+     1.3,
+     "golpe",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y3",
+   "cam": "cara",
+   "yoni": "corte1",
+   "otro": "orgullo",
+   "empuja": 1.45,
+   "sfx": [
+    [
+     0.1,
+     "tictac"
+    ]
+   ],
+   "despues": 0.1
+  },
+  {
+   "seg": 0.85,
+   "cam": "medio",
+   "yoni": "corte1-pulgar",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.0,
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.12,
+     "alegre",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y4",
+   "cam": "mano",
+   "yoni": "corte1-pulgar",
+   "otro": "orgullo",
+   "empuja": 1.25,
+   "musica": "tension"
+  },
+  {
+   "voz": "p2",
+   "cam": "otro",
+   "yoni": "corte1",
+   "otro": [
+    "orgullo",
+    "habla"
+   ],
+   "musica": "travesura",
+   "antes": 0.1,
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ]
+  },
+  {
+   "voz": "y5",
+   "antes": 0.35,
+   "cam": "ojo",
+   "yoni": "corte1",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.08,
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y6",
+   "cam": "medio",
+   "yoni": "corte1",
+   "yoniMov": "asiente",
+   "otro": "orgullo",
+   "musica": "tension",
+   "empuja": 1.12,
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.9,
+     "muelle",
+     -5
+    ],
+    [
+     1.7,
+     "muelle",
+     -5
+    ]
+   ]
+  },
+  {
+   "seg": 1.25,
+   "cam": "medio",
+   "yoni": "corte1",
+   "yoniMov": "tiembla",
+   "otro": [
+    "corta-a",
+    "corta-b"
+   ],
+   "otroMov": "corta",
+   "trozos": true,
+   "empuja": 1.2,
+   "sfx": [
+    [
+     0,
+     "papel",
+     -4
+    ],
+    [
+     0.2,
+     "toc",
+     -5
+    ],
+    [
+     0.4,
+     "toc",
+     -5
+    ],
+    [
+     0.6,
+     "toc",
+     -5
+    ],
+    [
+     0.8,
+     "toc",
+     -5
+    ],
+    [
+     1.0,
+     "toc",
+     -5
+    ]
+   ]
+  },
+  {
+   "seg": 0.75,
+   "cam": "medio",
+   "yoni": "corte2",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.0,
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ],
+    [
+     0.3,
+     "grillos"
+    ]
+   ]
+  },
+  {
+   "voz": "y7",
+   "cam": "cara",
+   "yoni": "corte2",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.2
+  },
+  {
+   "voz": "p3",
+   "cam": "otro",
+   "yoni": "corte2",
+   "otro": "agenda",
+   "musica": "travesura"
+  },
+  {
+   "voz": "y8",
+   "cam": "cara",
+   "yoni": "corte2",
+   "otro": "agenda",
+   "empuja": 1.12,
+   "sfx": [
+    [
+     1.3,
+     "contador"
+    ]
+   ]
+  },
+  {
+   "voz": "p4",
+   "cam": "otro",
+   "yoni": "corte2",
+   "otro": "agenda"
+  },
+  {
+   "voz": "y9",
+   "cam": "ojo",
+   "yoni": "corte2",
+   "yoniMov": "tiembla",
+   "otro": "agenda",
+   "musica": "tension",
+   "empuja": 1.25,
+   "sacude": 0.12,
+   "sfx": [
+    [
+     0,
+     "golpe",
+     -5
+    ]
+   ],
+   "despues": 0.05
+  },
+  {
+   "seg": 0.7,
+   "cam": "medio",
+   "yoni": "corte2-pulgar",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.0,
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.12,
+     "alegre",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y10",
+   "cam": "medio",
+   "yoni": "corte2-pulgar",
+   "otro": "orgullo",
+   "muda": true,
+   "empuja": 1.18,
+   "despues": 0.3,
+   "sfx": [
+    [
+     0.1,
+     "triste",
+     -4
+    ]
+   ]
+  }
+ ]
+}

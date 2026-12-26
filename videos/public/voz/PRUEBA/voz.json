@@ -1,0 +1,116 @@
+{
+ "id": "PRUEBA",
+ "prueba": true,
+ "escenas": [
+  {
+   "id": "a",
+   "quien": "narrador",
+   "texto": "El joven español ante la pregunta más peligrosa.",
+   "archivo": "a.wav",
+   "segundos": 2.879,
+   "huella": "5ce2e48fbf",
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0.086,
+     "fin": 0.26
+    },
+    {
+     "t": "joven",
+     "inicio": 0.26,
+     "fin": 0.564
+    },
+    {
+     "t": "español",
+     "inicio": 0.564,
+     "fin": 0.955
+    },
+    {
+     "t": "ante",
+     "inicio": 0.955,
+     "fin": 1.215
+    },
+    {
+     "t": "la",
+     "inicio": 1.215,
+     "fin": 1.389
+    },
+    {
+     "t": "pregunta",
+     "inicio": 1.389,
+     "fin": 1.823
+    },
+    {
+     "t": "más",
+     "inicio": 1.823,
+     "fin": 2.04
+    },
+    {
+     "t": "peligrosa.",
+     "inicio": 2.04,
+     "fin": 2.735
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "quien": "dani",
+   "texto": "¿Una y a casa?",
+   "archivo": "b.wav",
+   "segundos": 1.118,
+   "huella": "5506c99927",
+   "palabras": [
+    {
+     "t": "¿Una",
+     "inicio": 0.034,
+     "fin": 0.302
+    },
+    {
+     "t": "y",
+     "inicio": 0.302,
+     "fin": 0.436
+    },
+    {
+     "t": "a",
+     "inicio": 0.436,
+     "fin": 0.57
+    },
+    {
+     "t": "casa?",
+     "inicio": 0.57,
+     "fin": 1.063
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "quien": "narrador",
+   "texto": "No ha sido una.",
+   "archivo": "d.wav",
+   "segundos": 1.166,
+   "huella": "ad6efa765c",
+   "palabras": [
+    {
+     "t": "No",
+     "inicio": 0.035,
+     "fin": 0.214
+    },
+    {
+     "t": "ha",
+     "inicio": 0.214,
+     "fin": 0.393
+    },
+    {
+     "t": "sido",
+     "inicio": 0.393,
+     "fin": 0.661
+    },
+    {
+     "t": "una.",
+     "inicio": 0.661,
+     "fin": 1.108
+    }
+   ]
+  }
+ ]
+}
