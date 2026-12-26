@@ -1,0 +1,589 @@
+{
+ "p1": {
+  "quien": "colega",
+  "texto": "¡Yoni! ¡Cuánto tiempo, tío!",
+  "archivo": "p1.wav",
+  "segundos": 2.56,
+  "palabras": [
+   {
+    "t": "¡Yoni!",
+    "inicio": 0.04,
+    "fin": 0.59
+   },
+   {
+    "t": "¡Cuánto",
+    "inicio": 0.59,
+    "fin": 1.3
+   },
+   {
+    "t": "tiempo,",
+    "inicio": 1.3,
+    "fin": 2.1
+   },
+   {
+    "t": "tío!",
+    "inicio": 2.1,
+    "fin": 2.45
+   }
+  ]
+ },
+ "p2": {
+  "quien": "colega",
+  "texto": "Te acuerdas de mí, ¿verdad?",
+  "archivo": "p2.wav",
+  "segundos": 1.72,
+  "palabras": [
+   {
+    "t": "Te",
+    "inicio": 0.05,
+    "fin": 0.25
+   },
+   {
+    "t": "acuerdas",
+    "inicio": 0.25,
+    "fin": 0.8
+   },
+   {
+    "t": "de",
+    "inicio": 0.8,
+    "fin": 1
+   },
+   {
+    "t": "mí,",
+    "inicio": 1,
+    "fin": 1.15
+   },
+   {
+    "t": "¿verdad?",
+    "inicio": 1.15,
+    "fin": 1.58
+   }
+  ]
+ },
+ "p3": {
+  "quien": "colega",
+  "texto": "A ver, ¿cómo me llamo?",
+  "archivo": "p3.wav",
+  "segundos": 1.61,
+  "palabras": [
+   {
+    "t": "A",
+    "inicio": 0.04,
+    "fin": 0.18
+   },
+   {
+    "t": "ver,",
+    "inicio": 0.18,
+    "fin": 0.43
+   },
+   {
+    "t": "¿cómo",
+    "inicio": 0.43,
+    "fin": 0.93
+   },
+   {
+    "t": "me",
+    "inicio": 0.93,
+    "fin": 1.13
+   },
+   {
+    "t": "llamo?",
+    "inicio": 1.13,
+    "fin": 1.49
+   }
+  ]
+ },
+ "p4": {
+  "quien": "colega",
+  "texto": "Apunta mi número, anda.",
+  "archivo": "p4.wav",
+  "segundos": 1.33,
+  "palabras": [
+   {
+    "t": "Apunta",
+    "inicio": 0.04,
+    "fin": 0.44
+   },
+   {
+    "t": "mi",
+    "inicio": 0.44,
+    "fin": 0.62
+   },
+   {
+    "t": "número,",
+    "inicio": 0.62,
+    "fin": 0.93
+   },
+   {
+    "t": "anda.",
+    "inicio": 0.93,
+    "fin": 1.2
+   }
+  ]
+ },
+ "y1": {
+  "quien": "yoni",
+  "texto": "¿Quién es este señor?",
+  "archivo": "y1.wav",
+  "segundos": 1.19,
+  "palabras": [
+   {
+    "t": "¿Quién",
+    "inicio": 0.04,
+    "fin": 0.29
+   },
+   {
+    "t": "es",
+    "inicio": 0.29,
+    "fin": 0.45
+   },
+   {
+    "t": "este",
+    "inicio": 0.45,
+    "fin": 0.74
+   },
+   {
+    "t": "señor?",
+    "inicio": 0.74,
+    "fin": 1.08
+   }
+  ]
+ },
+ "y2": {
+  "quien": "yoni",
+  "texto": "Sabe mi nombre. Sabe mi nombre y yo no sé el suyo.",
+  "archivo": "y2.wav",
+  "segundos": 3.17,
+  "palabras": [
+   {
+    "t": "Sabe",
+    "inicio": 0.05,
+    "fin": 0.29
+   },
+   {
+    "t": "mi",
+    "inicio": 0.29,
+    "fin": 0.45
+   },
+   {
+    "t": "nombre.",
+    "inicio": 0.45,
+    "fin": 0.78
+   },
+   {
+    "t": "Sabe",
+    "inicio": 0.78,
+    "fin": 1.63
+   },
+   {
+    "t": "mi",
+    "inicio": 1.63,
+    "fin": 1.78
+   },
+   {
+    "t": "nombre",
+    "inicio": 1.78,
+    "fin": 2.12
+   },
+   {
+    "t": "y",
+    "inicio": 2.12,
+    "fin": 2.23
+   },
+   {
+    "t": "yo",
+    "inicio": 2.23,
+    "fin": 2.39
+   },
+   {
+    "t": "no",
+    "inicio": 2.39,
+    "fin": 2.54
+   },
+   {
+    "t": "sé",
+    "inicio": 2.54,
+    "fin": 2.65
+   },
+   {
+    "t": "el",
+    "inicio": 2.65,
+    "fin": 2.81
+   },
+   {
+    "t": "suyo.",
+    "inicio": 2.81,
+    "fin": 3.05
+   }
+  ]
+ },
+ "y3": {
+  "quien": "yoni",
+  "texto": "Llámale «tío». «Tío» vale para todos.",
+  "archivo": "y3.wav",
+  "segundos": 2.43,
+  "palabras": [
+   {
+    "t": "Llámale",
+    "inicio": 0.04,
+    "fin": 0.37
+   },
+   {
+    "t": "«tío».",
+    "inicio": 0.37,
+    "fin": 0.64
+   },
+   {
+    "t": "«Tío»",
+    "inicio": 0.64,
+    "fin": 1.38
+   },
+   {
+    "t": "vale",
+    "inicio": 1.38,
+    "fin": 1.6
+   },
+   {
+    "t": "para",
+    "inicio": 1.6,
+    "fin": 1.86
+   },
+   {
+    "t": "todos.",
+    "inicio": 1.86,
+    "fin": 2.31
+   }
+  ]
+ },
+ "y4": {
+  "quien": "yoni",
+  "texto": "¿Por qué le estoy abrazando?",
+  "archivo": "y4.wav",
+  "segundos": 1.31,
+  "palabras": [
+   {
+    "t": "¿Por",
+    "inicio": 0.06,
+    "fin": 0.31
+   },
+   {
+    "t": "qué",
+    "inicio": 0.31,
+    "fin": 0.41
+   },
+   {
+    "t": "le",
+    "inicio": 0.41,
+    "fin": 0.57
+   },
+   {
+    "t": "estoy",
+    "inicio": 0.57,
+    "fin": 0.76
+   },
+   {
+    "t": "abrazando?",
+    "inicio": 0.76,
+    "fin": 1.12
+   }
+  ]
+ },
+ "y5": {
+  "quien": "yoni",
+  "texto": "Di que no te acuerdas. Es lo normal.",
+  "archivo": "y5.wav",
+  "segundos": 2.07,
+  "palabras": [
+   {
+    "t": "Di",
+    "inicio": 0.04,
+    "fin": 0.19
+   },
+   {
+    "t": "que",
+    "inicio": 0.19,
+    "fin": 0.36
+   },
+   {
+    "t": "no",
+    "inicio": 0.36,
+    "fin": 0.5
+   },
+   {
+    "t": "te",
+    "inicio": 0.5,
+    "fin": 0.67
+   },
+   {
+    "t": "acuerdas.",
+    "inicio": 0.67,
+    "fin": 1.4
+   },
+   {
+    "t": "Es",
+    "inicio": 1.4,
+    "fin": 1.51
+   },
+   {
+    "t": "lo",
+    "inicio": 1.51,
+    "fin": 1.66
+   },
+   {
+    "t": "normal.",
+    "inicio": 1.66,
+    "fin": 1.94
+   }
+  ]
+ },
+ "y6": {
+  "quien": "yoni",
+  "texto": "¿Quién ha dicho que sí con la cabeza?",
+  "archivo": "y6.wav",
+  "segundos": 1.5,
+  "palabras": [
+   {
+    "t": "¿Quién",
+    "inicio": 0.04,
+    "fin": 0.23
+   },
+   {
+    "t": "ha",
+    "inicio": 0.23,
+    "fin": 0.35
+   },
+   {
+    "t": "dicho",
+    "inicio": 0.35,
+    "fin": 0.59
+   },
+   {
+    "t": "que",
+    "inicio": 0.59,
+    "fin": 0.74
+   },
+   {
+    "t": "sí",
+    "inicio": 0.74,
+    "fin": 0.85
+   },
+   {
+    "t": "con",
+    "inicio": 0.85,
+    "fin": 1.02
+   },
+   {
+    "t": "la",
+    "inicio": 1.02,
+    "fin": 1.13
+   },
+   {
+    "t": "cabeza?",
+    "inicio": 1.13,
+    "fin": 1.38
+   }
+  ]
+ },
+ "y7": {
+  "quien": "yoni",
+  "texto": "Tiene cara de Javi. O de Pablo. O de Marta.",
+  "archivo": "y7.wav",
+  "segundos": 3.1,
+  "palabras": [
+   {
+    "t": "Tiene",
+    "inicio": 0.04,
+    "fin": 0.33
+   },
+   {
+    "t": "cara",
+    "inicio": 0.33,
+    "fin": 0.57
+   },
+   {
+    "t": "de",
+    "inicio": 0.57,
+    "fin": 0.72
+   },
+   {
+    "t": "Javi.",
+    "inicio": 0.72,
+    "fin": 1.39
+   },
+   {
+    "t": "O",
+    "inicio": 1.39,
+    "fin": 1.5
+   },
+   {
+    "t": "de",
+    "inicio": 1.5,
+    "fin": 1.69
+   },
+   {
+    "t": "Pablo.",
+    "inicio": 1.69,
+    "fin": 2.39
+   },
+   {
+    "t": "O",
+    "inicio": 2.39,
+    "fin": 2.49
+   },
+   {
+    "t": "de",
+    "inicio": 2.49,
+    "fin": 2.65
+   },
+   {
+    "t": "Marta.",
+    "inicio": 2.65,
+    "fin": 2.97
+   }
+  ]
+ },
+ "y8": {
+  "quien": "yoni",
+  "texto": "El móvil. Que escriba él su nombre. Soy un genio.",
+  "archivo": "y8.wav",
+  "segundos": 3.26,
+  "palabras": [
+   {
+    "t": "El",
+    "inicio": 0.05,
+    "fin": 0.22
+   },
+   {
+    "t": "móvil.",
+    "inicio": 0.22,
+    "fin": 0.47
+   },
+   {
+    "t": "Que",
+    "inicio": 0.47,
+    "fin": 1.11
+   },
+   {
+    "t": "escriba",
+    "inicio": 1.11,
+    "fin": 1.56
+   },
+   {
+    "t": "él",
+    "inicio": 1.56,
+    "fin": 1.67
+   },
+   {
+    "t": "su",
+    "inicio": 1.67,
+    "fin": 1.83
+   },
+   {
+    "t": "nombre.",
+    "inicio": 1.83,
+    "fin": 2.45
+   },
+   {
+    "t": "Soy",
+    "inicio": 2.45,
+    "fin": 2.67
+   },
+   {
+    "t": "un",
+    "inicio": 2.67,
+    "fin": 2.83
+   },
+   {
+    "t": "genio.",
+    "inicio": 2.83,
+    "fin": 3.13
+   }
+  ]
+ },
+ "y9": {
+  "quien": "yoni",
+  "texto": "Se ha guardado como «Yo».",
+  "archivo": "y9.wav",
+  "segundos": 1.41,
+  "palabras": [
+   {
+    "t": "Se",
+    "inicio": 0.04,
+    "fin": 0.2
+   },
+   {
+    "t": "ha",
+    "inicio": 0.2,
+    "fin": 0.36
+   },
+   {
+    "t": "guardado",
+    "inicio": 0.36,
+    "fin": 0.85
+   },
+   {
+    "t": "como",
+    "inicio": 0.85,
+    "fin": 1.1
+   },
+   {
+    "t": "«Yo».",
+    "inicio": 1.1,
+    "fin": 1.27
+   }
+  ]
+ },
+ "y10": {
+  "quien": "yoni",
+  "texto": "Me ha invitado a su boda. Soy el padrino.",
+  "archivo": "y10.wav",
+  "segundos": 2.56,
+  "palabras": [
+   {
+    "t": "Me",
+    "inicio": 0.05,
+    "fin": 0.17
+   },
+   {
+    "t": "ha",
+    "inicio": 0.17,
+    "fin": 0.3
+   },
+   {
+    "t": "invitado",
+    "inicio": 0.3,
+    "fin": 0.68
+   },
+   {
+    "t": "a",
+    "inicio": 0.68,
+    "fin": 0.77
+   },
+   {
+    "t": "su",
+    "inicio": 0.77,
+    "fin": 0.94
+   },
+   {
+    "t": "boda.",
+    "inicio": 0.94,
+    "fin": 1.8
+   },
+   {
+    "t": "Soy",
+    "inicio": 1.8,
+    "fin": 1.98
+   },
+   {
+    "t": "el",
+    "inicio": 1.98,
+    "fin": 2.15
+   },
+   {
+    "t": "padrino.",
+    "inicio": 2.15,
+    "fin": 2.45
+   }
+  ]
+ }
+}

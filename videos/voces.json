@@ -37,6 +37,14 @@
    "nombre": "Alejandro Castellanos (España)",
    "say": "Reed (Spanish (Spain))",
    "nota": "Ya no se usa: el narrador documental se retiró el 26 dic 2026"
+  },
+  "vecino": {
+   "id": null,
+   "nombre": "Pepe Hidalgo - Spain Spanish"
+  },
+  "colega": {
+   "id": null,
+   "nombre": "Ginyin - Energetic, Clear and Engaging"
   }
  }
 }

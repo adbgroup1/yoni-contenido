@@ -1,0 +1,529 @@
+{
+ "p1": {
+  "quien": "vecino",
+  "texto": "¡Bueno, pues nada! ¡Hasta luego!",
+  "archivo": "p1.wav",
+  "segundos": 2.36,
+  "palabras": [
+   {
+    "t": "¡Bueno,",
+    "inicio": 0.04,
+    "fin": 0.39
+   },
+   {
+    "t": "pues",
+    "inicio": 0.39,
+    "fin": 0.85
+   },
+   {
+    "t": "nada!",
+    "inicio": 0.85,
+    "fin": 1.15
+   },
+   {
+    "t": "¡Hasta",
+    "inicio": 1.15,
+    "fin": 1.89
+   },
+   {
+    "t": "luego!",
+    "inicio": 1.89,
+    "fin": 2.24
+   }
+  ]
+ },
+ "p2": {
+  "quien": "vecino",
+  "texto": "Anda, ¿tú también vas por aquí?",
+  "archivo": "p2.wav",
+  "segundos": 1.98,
+  "palabras": [
+   {
+    "t": "Anda,",
+    "inicio": 0.04,
+    "fin": 0.3
+   },
+   {
+    "t": "¿tú",
+    "inicio": 0.3,
+    "fin": 0.42
+   },
+   {
+    "t": "también",
+    "inicio": 0.42,
+    "fin": 1.16
+   },
+   {
+    "t": "vas",
+    "inicio": 1.16,
+    "fin": 1.38
+   },
+   {
+    "t": "por",
+    "inicio": 1.38,
+    "fin": 1.65
+   },
+   {
+    "t": "aquí?",
+    "inicio": 1.65,
+    "fin": 1.86
+   }
+  ]
+ },
+ "p3": {
+  "quien": "vecino",
+  "texto": "¡Otra vez tú! ¡Qué casualidad!",
+  "archivo": "p3.wav",
+  "segundos": 2.82,
+  "palabras": [
+   {
+    "t": "¡Otra",
+    "inicio": 0.05,
+    "fin": 0.53
+   },
+   {
+    "t": "vez",
+    "inicio": 0.53,
+    "fin": 0.86
+   },
+   {
+    "t": "tú!",
+    "inicio": 0.86,
+    "fin": 1.17
+   },
+   {
+    "t": "¡Qué",
+    "inicio": 1.17,
+    "fin": 1.8
+   },
+   {
+    "t": "casualidad!",
+    "inicio": 1.8,
+    "fin": 2.71
+   }
+  ]
+ },
+ "p4": {
+  "quien": "vecino",
+  "texto": "Pues yo voy al cuarto. ¿Y tú?",
+  "archivo": "p4.wav",
+  "segundos": 1.96,
+  "palabras": [
+   {
+    "t": "Pues",
+    "inicio": 0.04,
+    "fin": 0.28
+   },
+   {
+    "t": "yo",
+    "inicio": 0.28,
+    "fin": 0.43
+   },
+   {
+    "t": "voy",
+    "inicio": 0.43,
+    "fin": 0.63
+   },
+   {
+    "t": "al",
+    "inicio": 0.63,
+    "fin": 0.79
+   },
+   {
+    "t": "cuarto.",
+    "inicio": 0.79,
+    "fin": 1.62
+   },
+   {
+    "t": "¿Y",
+    "inicio": 1.62,
+    "fin": 1.74
+   },
+   {
+    "t": "tú?",
+    "inicio": 1.74,
+    "fin": 1.85
+   }
+  ]
+ },
+ "y1": {
+  "quien": "yoni",
+  "texto": "No. Que no vaya para allá.",
+  "archivo": "y1.wav",
+  "segundos": 1.82,
+  "palabras": [
+   {
+    "t": "No.",
+    "inicio": 0.05,
+    "fin": 0.17
+   },
+   {
+    "t": "Que",
+    "inicio": 0.17,
+    "fin": 0.98
+   },
+   {
+    "t": "no",
+    "inicio": 0.98,
+    "fin": 1.11
+   },
+   {
+    "t": "vaya",
+    "inicio": 1.11,
+    "fin": 1.36
+   },
+   {
+    "t": "para",
+    "inicio": 1.36,
+    "fin": 1.55
+   },
+   {
+    "t": "allá.",
+    "inicio": 1.55,
+    "fin": 1.71
+   }
+  ]
+ },
+ "y2": {
+  "quien": "yoni",
+  "texto": "Va para allá.",
+  "archivo": "y2.wav",
+  "segundos": 0.82,
+  "palabras": [
+   {
+    "t": "Va",
+    "inicio": 0.04,
+    "fin": 0.2
+   },
+   {
+    "t": "para",
+    "inicio": 0.2,
+    "fin": 0.49
+   },
+   {
+    "t": "allá.",
+    "inicio": 0.49,
+    "fin": 0.7
+   }
+  ]
+ },
+ "y3": {
+  "quien": "yoni",
+  "texto": "Vale. Mira el móvil. Haz como que te llaman.",
+  "archivo": "y3.wav",
+  "segundos": 2.68,
+  "palabras": [
+   {
+    "t": "Vale.",
+    "inicio": 0.04,
+    "fin": 0.22
+   },
+   {
+    "t": "Mira",
+    "inicio": 0.22,
+    "fin": 0.86
+   },
+   {
+    "t": "el",
+    "inicio": 0.86,
+    "fin": 0.96
+   },
+   {
+    "t": "móvil.",
+    "inicio": 0.96,
+    "fin": 1.11
+   },
+   {
+    "t": "Haz",
+    "inicio": 1.11,
+    "fin": 1.79
+   },
+   {
+    "t": "como",
+    "inicio": 1.79,
+    "fin": 2
+   },
+   {
+    "t": "que",
+    "inicio": 2,
+    "fin": 2.15
+   },
+   {
+    "t": "te",
+    "inicio": 2.15,
+    "fin": 2.29
+   },
+   {
+    "t": "llaman.",
+    "inicio": 2.29,
+    "fin": 2.57
+   }
+  ]
+ },
+ "y4": {
+  "quien": "yoni",
+  "texto": "Estoy hablando con la calculadora.",
+  "archivo": "y4.wav",
+  "segundos": 1.77,
+  "palabras": [
+   {
+    "t": "Estoy",
+    "inicio": 0.04,
+    "fin": 0.38
+   },
+   {
+    "t": "hablando",
+    "inicio": 0.38,
+    "fin": 0.74
+   },
+   {
+    "t": "con",
+    "inicio": 0.74,
+    "fin": 0.94
+   },
+   {
+    "t": "la",
+    "inicio": 0.94,
+    "fin": 1.11
+   },
+   {
+    "t": "calculadora.",
+    "inicio": 1.11,
+    "fin": 1.66
+   }
+  ]
+ },
+ "y5": {
+  "quien": "yoni",
+  "texto": "Me ato el zapato. Y que se adelante.",
+  "archivo": "y5.wav",
+  "segundos": 2.11,
+  "palabras": [
+   {
+    "t": "Me",
+    "inicio": 0.06,
+    "fin": 0.16
+   },
+   {
+    "t": "ato",
+    "inicio": 0.16,
+    "fin": 0.35
+   },
+   {
+    "t": "el",
+    "inicio": 0.35,
+    "fin": 0.45
+   },
+   {
+    "t": "zapato.",
+    "inicio": 0.45,
+    "fin": 0.72
+   },
+   {
+    "t": "Y",
+    "inicio": 0.72,
+    "fin": 1.29
+   },
+   {
+    "t": "que",
+    "inicio": 1.29,
+    "fin": 1.48
+   },
+   {
+    "t": "se",
+    "inicio": 1.48,
+    "fin": 1.59
+   },
+   {
+    "t": "adelante.",
+    "inicio": 1.59,
+    "fin": 1.98
+   }
+  ]
+ },
+ "y6": {
+  "quien": "yoni",
+  "texto": "Me está esperando. ¿Por qué me espera?",
+  "archivo": "y6.wav",
+  "segundos": 2.03,
+  "palabras": [
+   {
+    "t": "Me",
+    "inicio": 0.04,
+    "fin": 0.16
+   },
+   {
+    "t": "está",
+    "inicio": 0.16,
+    "fin": 0.35
+   },
+   {
+    "t": "esperando.",
+    "inicio": 0.35,
+    "fin": 0.79
+   },
+   {
+    "t": "¿Por",
+    "inicio": 0.79,
+    "fin": 1.29
+   },
+   {
+    "t": "qué",
+    "inicio": 1.29,
+    "fin": 1.45
+   },
+   {
+    "t": "me",
+    "inicio": 1.45,
+    "fin": 1.66
+   },
+   {
+    "t": "espera?",
+    "inicio": 1.66,
+    "fin": 1.91
+   }
+  ]
+ },
+ "y7": {
+  "quien": "yoni",
+  "texto": "Llevo zapatos sin cordones.",
+  "archivo": "y7.wav",
+  "segundos": 1.65,
+  "palabras": [
+   {
+    "t": "Llevo",
+    "inicio": 0.04,
+    "fin": 0.35
+   },
+   {
+    "t": "zapatos",
+    "inicio": 0.35,
+    "fin": 0.8
+   },
+   {
+    "t": "sin",
+    "inicio": 0.8,
+    "fin": 1.05
+   },
+   {
+    "t": "cordones.",
+    "inicio": 1.05,
+    "fin": 1.53
+   }
+  ]
+ },
+ "y8": {
+  "quien": "yoni",
+  "texto": "Tres despedidas. Ya no me quedan más.",
+  "archivo": "y8.wav",
+  "segundos": 2.38,
+  "palabras": [
+   {
+    "t": "Tres",
+    "inicio": 0.04,
+    "fin": 0.28
+   },
+   {
+    "t": "despedidas.",
+    "inicio": 0.28,
+    "fin": 0.85
+   },
+   {
+    "t": "Ya",
+    "inicio": 0.85,
+    "fin": 1.44
+   },
+   {
+    "t": "no",
+    "inicio": 1.44,
+    "fin": 1.6
+   },
+   {
+    "t": "me",
+    "inicio": 1.6,
+    "fin": 1.77
+   },
+   {
+    "t": "quedan",
+    "inicio": 1.77,
+    "fin": 2.11
+   },
+   {
+    "t": "más.",
+    "inicio": 2.11,
+    "fin": 2.27
+   }
+  ]
+ },
+ "y9": {
+  "quien": "yoni",
+  "texto": "Vivimos en el mismo edificio.",
+  "archivo": "y9.wav",
+  "segundos": 1.86,
+  "palabras": [
+   {
+    "t": "Vivimos",
+    "inicio": 0.05,
+    "fin": 0.5
+   },
+   {
+    "t": "en",
+    "inicio": 0.5,
+    "fin": 0.69
+   },
+   {
+    "t": "el",
+    "inicio": 0.69,
+    "fin": 0.87
+   },
+   {
+    "t": "mismo",
+    "inicio": 0.87,
+    "fin": 1.22
+   },
+   {
+    "t": "edificio.",
+    "inicio": 1.22,
+    "fin": 1.75
+   }
+  ]
+ },
+ "y10": {
+  "quien": "yoni",
+  "texto": "Yo, al quinto. Por las escaleras.",
+  "archivo": "y10.wav",
+  "segundos": 2.62,
+  "palabras": [
+   {
+    "t": "Yo,",
+    "inicio": 0.07,
+    "fin": 0.22
+   },
+   {
+    "t": "al",
+    "inicio": 0.22,
+    "fin": 0.37
+   },
+   {
+    "t": "quinto.",
+    "inicio": 0.37,
+    "fin": 1
+   },
+   {
+    "t": "Por",
+    "inicio": 1,
+    "fin": 1.71
+   },
+   {
+    "t": "las",
+    "inicio": 1.71,
+    "fin": 1.9
+   },
+   {
+    "t": "escaleras.",
+    "inicio": 1.9,
+    "fin": 2.5
+   }
+  ]
+ }
+}

@@ -21,3 +21,6 @@ Trabaja en `videos/`. Un vídeo cada vez, y commit al terminar cada uno.
 
 **Si faltan poses o voces y no hay forma de generarlas** (en la nube no hay ChatGPT), no se improvisa: se apunta en la nota y se pasa al
 siguiente guion que use material ya hecho.
+
+**Recursos de la plantilla** (`guiones/V02.json` y `V03.json` son ejemplos): `anda` mueve la calle, `yoniX` y `otroX` separan a los
+personajes para que ninguna mano tape una cara, y `cam: "pie"` enseña el zapato. Si una frase nombra un objeto, se ve el objeto.

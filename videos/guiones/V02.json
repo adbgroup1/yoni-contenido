@@ -1,0 +1,307 @@
+{
+ "id": "V02",
+ "titulo": "Adiós. (Y vamos en la misma dirección)",
+ "serie": "Por dentro",
+ "APUESTA": "Microapuro universal con voz interior, como V01 (aprobado) y el patrón de frangonzalezanimation (281.700 me gusta). Se lo mandas al amigo que se cambia de acera. Se quedan porque cada truco para evitar al conocido alarga el paseo y la despedida se repite cada vez peor.",
+ "fondo": "calle-acera",
+ "reparto": {
+  "yoni": "calle",
+  "otro": "vecino"
+ },
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/v02-vecino.mp3",
+   "quien": "vecino",
+   "frases": [
+    [
+     "p1",
+     "¡Bueno, pues nada! ¡Hasta luego!"
+    ],
+    [
+     "p2",
+     "Anda, ¿tú también vas por aquí?"
+    ],
+    [
+     "p3",
+     "¡Otra vez tú! ¡Qué casualidad!"
+    ],
+    [
+     "p4",
+     "Pues yo voy al cuarto. ¿Y tú?"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/v02-yoni.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "No. Que no vaya para allá."
+    ],
+    [
+     "y2",
+     "Va para allá."
+    ],
+    [
+     "y3",
+     "Vale. Mira el móvil. Haz como que te llaman."
+    ],
+    [
+     "y4",
+     "Estoy hablando con la calculadora."
+    ],
+    [
+     "y5",
+     "Me ato el zapato. Y que se adelante."
+    ],
+    [
+     "y6",
+     "Me está esperando. ¿Por qué me espera?"
+    ],
+    [
+     "y7",
+     "Llevo zapatos sin cordones."
+    ],
+    [
+     "y8",
+     "Tres despedidas. Ya no me quedan más."
+    ],
+    [
+     "y9",
+     "Vivimos en el mismo edificio."
+    ],
+    [
+     "y10",
+     "Yo, al quinto. Por las escaleras."
+    ]
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "cam": "medio",
+   "yoni": "saluda",
+   "otro": [
+    "saluda",
+    "saluda-habla"
+   ],
+   "musica": "travesura",
+   "yoniX": 310,
+   "otroX": 820
+  },
+  {
+   "voz": "y1",
+   "antes": 0.4,
+   "cam": "cara",
+   "yoni": "quieto",
+   "otro": "saluda",
+   "empuja": 1.15,
+   "muda": true,
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y2",
+   "antes": 0.45,
+   "cam": "medio",
+   "yoni": "camina",
+   "yoniMov": "anda",
+   "otro": "camina",
+   "otroMov": "anda",
+   "otroDer": true,
+   "anda": true,
+   "musica": "tension",
+   "sfx": [
+    [
+     0,
+     "pasos"
+    ]
+   ]
+  },
+  {
+   "voz": "p2",
+   "cam": "otro",
+   "yoni": "camina",
+   "yoniMov": "anda",
+   "otro": "senala",
+   "otroDer": false,
+   "otroMov": "anda",
+   "anda": true,
+   "musica": "travesura"
+  },
+  {
+   "voz": "y3",
+   "cam": "cara",
+   "yoni": "camina",
+   "yoniMov": "anda",
+   "otro": "camina",
+   "otroMov": "anda",
+   "otroDer": true,
+   "anda": true,
+   "musica": "tension",
+   "empuja": 1.2
+  },
+  {
+   "voz": "y4",
+   "antes": 0.5,
+   "cam": "cara",
+   "yoni": "movil",
+   "otro": "espera",
+   "muda": true,
+   "empuja": 1.15,
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y5",
+   "cam": "medio",
+   "yoni": "zapato",
+   "otro": "camina",
+   "otroMov": "anda",
+   "otroDer": true,
+   "otroX": 880,
+   "musica": "travesura",
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ]
+  },
+  {
+   "voz": "y6",
+   "antes": 0.35,
+   "cam": "medio",
+   "yoni": "zapato",
+   "yoniMov": "tiembla",
+   "otro": "espera",
+   "musica": "tension",
+   "empuja": 1.35,
+   "sfx": [
+    [
+     0,
+     "golpe",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y7",
+   "antes": 0.5,
+   "cam": "pie",
+   "yoni": "zapato",
+   "otro": "espera",
+   "muda": true,
+   "empuja": 1.12,
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "p3",
+   "cam": "medio",
+   "yoni": "planta",
+   "yoniMov": "tiembla",
+   "otro": [
+    "espera",
+    "espera-habla"
+   ],
+   "musica": "travesura",
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y8",
+   "cam": "cara",
+   "yoni": "planta",
+   "otro": "espera",
+   "musica": "tension",
+   "empuja": 1.2
+  },
+  {
+   "voz": "p4",
+   "cam": "otro",
+   "yoni": "quieto",
+   "otro": [
+    "saluda",
+    "saluda-habla"
+   ],
+   "musica": "travesura",
+   "sfx": [
+    [
+     0,
+     "timbre",
+     -8
+    ]
+   ]
+  },
+  {
+   "voz": "y9",
+   "antes": 0.3,
+   "cam": "ojo",
+   "yoni": "quieto",
+   "yoniMov": "tiembla",
+   "otro": "espera",
+   "musica": "tension",
+   "empuja": 1.25,
+   "sacude": 0.1,
+   "sfx": [
+    [
+     0,
+     "golpe",
+     -4
+    ]
+   ]
+  },
+  {
+   "voz": "y10",
+   "antes": 0.5,
+   "cam": "medio",
+   "yoni": "saluda",
+   "otro": "espera",
+   "muda": true,
+   "empuja": 1.12,
+   "despues": 0.35,
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     1.2,
+     "triste",
+     -4
+    ]
+   ],
+   "yoniX": 310,
+   "otroX": 820
+  }
+ ],
+ "fondoAncho": 1330,
+ "fondoY": -430
+}

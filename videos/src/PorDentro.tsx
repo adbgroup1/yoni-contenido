@@ -6,12 +6,12 @@ import { Efecto, Efectos, Musica, Pista, Voz } from "./yoni";
 const { fontFamily } = loadFont("normal", { weights: ["400"], subsets: ["latin"] });
 type Palabra = { t: string; inicio: number; fin: number };
 export type Frase = { quien: string; texto: string; archivo: string; segundos: number; palabras: Palabra[] };
-type Camara = "medio" | "cara" | "ojo" | "mano" | "otro";
-export type Plano = { voz?: string; antes?: number; despues?: number; seg?: number; cam: Camara; empuja?: number; yoni: string; yoniMov?: "asiente" | "tiembla"; otro: string | [string, string]; otroMov?: "corta"; sfx?: [number, Efecto, number?][]; trozos?: boolean; sacude?: number; muda?: boolean; musica?: Pista };
-export type Guion = { id: string; fondo: string; reparto: { yoni: string; otro: string }; suelo?: number; planos: Plano[] };
+type Camara = "medio" | "pie" | "cara" | "ojo" | "mano" | "otro";
+export type Plano = { voz?: string; antes?: number; despues?: number; seg?: number; cam: Camara; empuja?: number; yoni: string; yoniMov?: "asiente" | "tiembla" | "anda"; otro: string | [string, string]; otroMov?: "corta" | "anda"; otroDer?: boolean; anda?: boolean; otroX?: number; yoniX?: number; sfx?: [number, Efecto, number?][]; trozos?: boolean; sacude?: number; muda?: boolean; musica?: Pista };
+export type Guion = { id: string; fondo: string; reparto: { yoni: string; otro: string }; suelo?: number; fondoAncho?: number; fondoY?: number; planos: Plano[] };
 export const montar = (g: Guion, voz: Record<string, Frase>) => { let t = 0; return g.planos.map((p) => { const a = p.antes ?? 0.12, s = p.voz ? a + voz[p.voz].segundos + (p.despues ?? 0.12) : p.seg ?? 0.6, r = { ...p, en: t, hasta: t + s, habla: t + a }; t += s; return r; }); };
 export const duracion = (g: Guion, voz: Record<string, Frase>) => montar(g, voz).at(-1)!.hasta;
-const PUNTO: Record<Camara, [number, number, number]> = { medio: [540, 985, 1.02], cara: [400, 830, 2.05], ojo: [385, 800, 3.5], mano: [660, 880, 2.3], otro: [760, 960, 1.7] };
+const PUNTO: Record<Camara, [number, number, number]> = { medio: [540, 985, 1.02], cara: [400, 830, 2.05], ojo: [385, 800, 3.5], mano: [660, 880, 2.3], otro: [760, 960, 1.7], pie: [440, 1395, 2.7] };
 /** Muñeco por poses: al cambiar de pose se aplasta y rebota; mientras, respira a saltos de dos fotogramas, como la animación de toda la vida. */
 const Muneco: React.FC<{ carpeta: string; pose: string; x: number; y: number; k: number; desde: number; espejo?: boolean; mov?: string; bota?: number }> = ({ carpeta, pose, x, y, k, desde, espejo, mov, bota = 0 }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig(), t = f / fps, dos = Math.floor(f / 2) * 2 / fps;
@@ -20,6 +20,7 @@ const Muneco: React.FC<{ carpeta: string; pose: string; x: number; y: number; k:
   if (mov === "asiente") { const n = Math.abs(Math.sin((t - desde) * 13)); sy -= 0.13 * n; }
   if (mov === "tiembla") { dx = 7 * (random(`x${f}`) - 0.5); dy = 7 * (random(`y${f}`) - 0.5); }
   if (mov === "corta") { rot = 4 * Math.sin(t * 24); dx = -14 * Math.abs(Math.sin(t * 24)); }
+  if (mov === "anda") { const n = Math.sin(t * 11); dy = -26 * Math.abs(n); rot = 2.4 * n; }
   return <Img src={staticFile(`sprites/${carpeta}/${pose}.png`)} style={{ position: "absolute", left: x, top: y, height: 520 * k, transformOrigin: "50% 100%", transform: `translate(-50%,-100%) translate(${dx}px,${dy}px) rotate(${rot}deg) scale(${(espejo ? -1 : 1) * (2 - sy)},${sy})` }} />;
 };
 const Trozos: React.FC<{ desde: number; n?: number }> = ({ desde, n = 16 }) => { const f = useCurrentFrame(), t = f / 30 - desde;
@@ -41,13 +42,17 @@ export const PorDentro: React.FC<{ guion: Guion; voz: Record<string, Frase> }> =
   let sx = 0, sy = 0; if (p.sacude !== undefined && d >= p.sacude) { const q = d - p.sacude, a = 30 * Math.exp(-q * 5); sx = a * Math.sin(q * 85); sy = a * Math.cos(q * 71); }
   const suena = !!fr && fr.quien !== "yoni" && fr.palabras.some((w) => t - p.habla >= w.inicio && t - p.habla < w.fin), boca = suena && Math.floor(f / 3) % 3 !== 2;
   const otro = Array.isArray(p.otro) ? (p.otroMov === "corta" ? p.otro[Math.floor(f / 3) % 2] : p.otro[boca ? 1 : 0]) : p.otro, suelo = g.suelo ?? 1520;
+  // anda: los personajes se quedan en el centro y es la calle la que pasa (copias del fondo en espejo, sin costuras)
+  // El paseo acaba siempre en un número par de fondos: se para en el encuadre original, nunca en una costura.
+  const W = g.fondoAncho ?? 1100, paseado = (h: number) => P.reduce((a, q) => a + (q.anda ? Math.max(0, Math.min(h, q.hasta) - q.en) : 0), 0), total = paseado(1e9), hayPaseo = total > 0;
+  const andado = hayPaseo ? (paseado(t) / total) * 2 * W * Math.max(1, Math.round((total * 400) / (2 * W))) : 0, tramo = Math.floor(andado / W);
   const habla = P.filter((q) => q.voz).map((q) => [q.habla, q.habla + voz[q.voz!].segundos] as [number, number]), pistas = [...new Set(P.map((q) => q.musica).filter(Boolean))] as Pista[];
   const pistaDe = (j: number) => { while (j >= 0 && !P[j].musica) j--; return P[j]?.musica; };
   return <AbsoluteFill style={{ background: "#FF9890", overflow: "hidden" }}>
     <div style={{ position: "absolute", width: 1080, height: 1920, transformOrigin: "0 0", transform: `translate(${540 + sx}px,${960 + sy}px) scale(${z}) translate(${-cx}px,${-cy}px)` }}>
-      <Img src={staticFile(`fondos/${g.fondo}.png`)} style={{ position: "absolute", width: 1100, left: -10, top: -20 }} />
-      <Muneco carpeta={g.reparto.otro} pose={otro} x={790} y={suelo - 45} k={1.62} desde={prim("otro")} espejo mov={p.otroMov} bota={suena ? Math.abs(Math.sin(t * 16)) : 0} />
-      <Muneco carpeta={g.reparto.yoni} pose={p.yoni} x={390} y={suelo} k={1.75} desde={prim("yoni")} mov={p.yoniMov} />
+      {(hayPaseo ? [tramo - 1, tramo, tramo + 1] : [0]).map((n) => <Img key={n} src={staticFile(`fondos/${g.fondo}.png`)} style={{ position: "absolute", width: W, left: (1080 - W) / 2 + n * W - andado, top: g.fondoY ?? -20, transform: n % 2 ? "scaleX(-1)" : undefined }} />)}
+      <Muneco carpeta={g.reparto.otro} pose={otro} x={p.otroX ?? 790} y={suelo - 45} k={1.62} desde={prim("otro")} espejo={!p.otroDer} mov={p.otroMov} bota={suena ? Math.abs(Math.sin(t * 16)) : 0} />
+      <Muneco carpeta={g.reparto.yoni} pose={p.yoni} x={p.yoniX ?? 390} y={suelo} k={1.75} desde={prim("yoni")} mov={p.yoniMov} />
       {P.map((q, j) => q.trozos && t >= q.en && t < q.en + 2 ? <Trozos key={j} desde={q.en} /> : null)}
     </div>
     {p.cam === "ojo" && <AbsoluteFill style={{ boxShadow: "inset 0 0 260px 90px rgba(0,0,0,.55)" }} />}
