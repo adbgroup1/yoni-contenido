@@ -17,7 +17,7 @@ Los dibuja en la nube el agente de dibujo (skill `yoni-dibujo`), los lunes. Aqu�
 | `peluquera` | corta-a, corta-b, habla, espejo, agenda, orgullo |
 | `marta` (melena negra, sudadera morada, voz de marta) | quieta, habla, movil, paraguas, senala, cruzada (hoja en Canva: `MAHfCMfHdOk`, sirve de referencia para personajes nuevos) |
 | `madre` (unos 50 años, gafas, chaqueta mostaza; voz de madre) | quieta, habla, movil (al oído), taper (lo ofrece), senala, cruzada |
-| Fondos | peluqueria, calle-acera, fiesta-piso, **calle-lluvia** (portal, charcos; Canva `MAHfCCkN8H8`), **salon** (sofá verde de frente, de noche; Canva `MAHfB4FnAic`), **bar** (barra y taburetes; Canva `MAHfCL370mY`), **cocina** (de piso, de frente, con nevera) |
+| Fondos | peluqueria, calle-acera, fiesta-piso, **calle-lluvia** (portal, charcos; Canva `MAHfCCkN8H8`), **salon** (sofá verde de frente, de noche; Canva `MAHfB4FnAic`), **bar** (barra y taburetes; Canva `MAHfCL370mY`), **cocina** (de piso, de frente, con nevera), **metro** (vagón, asientos al fondo) |
 
 `reparto.yoni` admite una sola carpeta por vídeo. Las parejas se pueden mezclar: el colega puede salir en la calle y el vecino, en la fiesta.
 
