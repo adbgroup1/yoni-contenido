@@ -9,8 +9,8 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 | V03 | No sé cómo se llama y ya es tarde | Por dentro | Programado | 2026-12-31 14:00 | Metricool 487287211 |
 | V04 | Hazme una foto, solo una | Solo una | Aprobado |  | 8/10 |
 | V05 | Saludas y no era a ti | Por dentro | Aprobado |  | 8/10 |
-| V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Idea |  | 8/10 · falta fondo de salón |
-| V07 | Llueve y eres de cartón | Cartón | Idea |  | 8/10 · faltan poses |
+| V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Idea |  | 8/10 · dibujos listos |
+| V07 | Llueve y eres de cartón | Cartón | Idea |  | 8/10 · dibujos listos |
 | V08 | Tres «¿qué?» y te ríes | Por dentro | Idea |  | 9/10 |
 
 ## Ideas del 28 dic 2026
