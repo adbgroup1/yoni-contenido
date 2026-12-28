@@ -16,7 +16,8 @@ Los dibuja en la nube el agente de dibujo (skill `yoni-dibujo`), los lunes. Aqu�
 | `colega` (rubio, camisa hawaiana, voz del colega) | alegre, alegre-habla, abrazo, cruzado, cruzado-habla, movil |
 | `peluquera` | corta-a, corta-b, habla, espejo, agenda, orgullo |
 | `marta` (melena negra, sudadera morada, voz de marta) | quieta, habla, movil, paraguas, senala, cruzada (hoja en Canva: `MAHfCMfHdOk`, sirve de referencia para personajes nuevos) |
-| Fondos | peluqueria, calle-acera, fiesta-piso, **calle-lluvia** (portal, charcos; Canva `MAHfCCkN8H8`), **salon** (sofá verde de frente, de noche; Canva `MAHfB4FnAic`), **bar** (barra y taburetes; Canva `MAHfCL370mY`) |
+| `madre` (unos 50 años, gafas, chaqueta mostaza; voz de madre) | quieta, habla, movil (al oído), taper (lo ofrece), senala, cruzada |
+| Fondos | peluqueria, calle-acera, fiesta-piso, **calle-lluvia** (portal, charcos; Canva `MAHfCCkN8H8`), **salon** (sofá verde de frente, de noche; Canva `MAHfB4FnAic`), **bar** (barra y taburetes; Canva `MAHfCL370mY`), **cocina** (de piso, de frente, con nevera) |
 
 `reparto.yoni` admite una sola carpeta por vídeo. Las parejas se pueden mezclar: el colega puede salir en la calle y el vecino, en la fiesta.
 
@@ -27,7 +28,7 @@ Los dibuja en la nube el agente de dibujo (skill `yoni-dibujo`), los lunes. Aqu�
 | 28 dic 2026 | V07 Llueve y eres de cartón | **Yoni mojado (6):** quieto con gotas, careta algo doblada, careta muy doblada, caminando encogido, mirando arriba, mirando un móvil. **Marta (6):** quieta, habla, móvil, paraguas, señala, brazos cruzados. **Fondo:** calle con portal y cielo gris | Hecho |
 | 28 dic 2026 | V06 «Ya salgo», desde el sofá | **Fondo:** salón de casa con un sofá (el único interior que hay es una fiesta, y la pose `base/sofa` queda sentada en el aire) | Hecho |
 | 28 dic 2026 | Reserva: cualquier idea de comida o cañas | **Yoni bar (6):** asiente, se ríe falso con la mano en la tripa, brazos caídos de derrota, manos en la cabeza, se despide con la mano, paga con una tarjeta. **Fondo:** interior de un bar español, con barra y taburetes | Hecho |
-| 28 dic 2026 | Reserva: ideas de familia (la madre que llama, el táper, «¿ya comes bien?») | **Madre (6)**, personaje nuevo `madre`: unos 50 años, pelo castaño corto con volumen, gafas, chaqueta de punto mostaza y falda azul marino; sin careta. Quieta con las manos juntas, habla con una mano abierta, móvil al oído, ofrece un táper, señala con el dedo, brazos cruzados. **Fondo:** cocina de piso español, con azulejos y nevera, sin marcas | Pendiente |
+| 28 dic 2026 | Reserva: ideas de familia (la madre que llama, el táper, «¿ya comes bien?») | **Madre (6)**, personaje nuevo `madre`: unos 50 años, pelo castaño corto con volumen, gafas, chaqueta de punto mostaza y falda azul marino; sin careta. Quieta con las manos juntas, habla con una mano abierta, móvil al oído, ofrece un táper, señala con el dedo, brazos cruzados. **Fondo:** cocina de piso español, con azulejos y nevera, sin marcas | Hecho |
 
 **Cupo:** el gratuito de Canva se agotó el 28 dic 2026 (aquel día se hicieron 5 imágenes). Se renueva el día 1 de cada mes, a las 00:00 UTC. Hoja y fondo son una
 imagen cada uno. **Primero, lo que pide una idea concreta; lo de «Reserva», solo si sobra.** La descarga desde la nube ya está permitida.

@@ -19,7 +19,7 @@ description: Agente 2 de Yoni. Convierte las tres mejores ideas de la semana en 
    - Los números, con letras.
    - **Voces variadas:** la de Yoni es siempre la misma. Cada otro personaje lleva en su toma `"voz": "<nombre exacto>"`, elegida de su lista en
      `videos/voces.json` según el carácter de la escena, y distinta de las de los 3 vídeos anteriores (lo comprueba `control.mjs`). Alterna también quién
-     sale con él (hay vecino, colega, marta y peluquera) y el tono con el que piensa Yoni: no siempre agobiado; también digno, optimista o resignado.
+     sale con él (hay vecino, colega, marta, madre y peluquera) y el tono con el que piensa Yoni: no siempre agobiado; también digno, optimista o resignado.
 4. Pide pocas poses: 6 de Yoni y 6 del otro personaje. Mira antes `videos/public/sprites/`.
 5. Puntúa de 0 a 10 gancho, identificación, escalada, remate y ganas de mandarlo. La nota es la **más baja** de las cinco. Menos de 8: se rehace.
 6. `cd videos && node scripts/control.mjs <ID>` tiene que salir en verde. En la nube fallará solo
