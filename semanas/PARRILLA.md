@@ -7,7 +7,7 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 | V01 | ¿Te gusta cómo ha quedado? | Por dentro | Publicado | 2026-12-27 20:30 | Metricool 487287144 |
 | V02 | Adiós. (Y vamos en la misma dirección) | Por dentro | Programado | 2026-12-29 20:30 | Metricool 487287172 |
 | V03 | No sé cómo se llama y ya es tarde | Por dentro | Programado | 2026-12-31 14:00 | Metricool 487287211 |
-| V04 | Hazme una foto, solo una | Solo una | Guion |  | 9/10 |
+| V04 | Hazme una foto, solo una | Solo una | Cambios |  | 8/10 · montado; falta el visto bueno de `oir.mjs` (Gemini 429/503) |
 | V05 | Saludas y no era a ti | Por dentro | Guion |  | 8/10 |
 | V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Idea |  | 8/10 · falta fondo de salón |
 | V07 | Llueve y eres de cartón | Cartón | Idea |  | 8/10 · faltan poses |
