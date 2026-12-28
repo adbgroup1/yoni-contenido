@@ -17,7 +17,7 @@
    "frases": [
     [
      "p1",
-     "¡Ey! ¡Aquí, aquí!",
+     "¡Eh! ¡Aquí, aquí!",
      "shouting happily across the street"
     ],
     [
@@ -101,8 +101,8 @@
    "antes": 0.05,
    "despues": 0.1,
    "musica": "travesura",
-   "yoniX": 310,
-   "otroX": 820,
+   "yoniX": 285,
+   "otroX": 860,
    "cam": "medio",
    "yoni": "saluda",
    "otro": [
@@ -116,7 +116,8 @@
    "cam": "cara",
    "yoni": "saluda",
    "otro": "alegre",
-   "yoniX": 330
+   "yoniX": 330,
+   "otroX": 1100
   },
   {
    "voz": "p2",
@@ -132,8 +133,8 @@
      "entra"
     ]
    ],
-   "yoniX": 310,
-   "otroX": 850
+   "yoniX": 230,
+   "otroX": 870
   },
   {
    "voz": "y2",
@@ -179,7 +180,8 @@
      "muelle",
      -5
     ]
-   ]
+   ],
+   "otroX": 1300
   },
   {
    "voz": "y5",
@@ -261,8 +263,8 @@
   {
    "voz": "p4",
    "musica": "travesura",
-   "yoniX": 310,
-   "otroX": 820,
+   "yoniX": 285,
+   "otroX": 860,
    "cam": "medio",
    "yoni": "quieto",
    "otro": [
@@ -281,7 +283,8 @@
    "empuja": 1.15,
    "cam": "cara",
    "yoni": "quieto",
-   "otro": "alegre"
+   "otro": "alegre",
+   "otroX": 1100
   },
   {
    "voz": "y10",

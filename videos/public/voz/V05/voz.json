@@ -1,0 +1,499 @@
+{
+ "p1": {
+  "quien": "colega",
+  "texto": "¡Eh! ¡Aquí, aquí!",
+  "archivo": "p1.wav",
+  "segundos": 1.7,
+  "palabras": [
+   {
+    "t": "¡Eh!",
+    "inicio": 0.04,
+    "fin": 0.43
+   },
+   {
+    "t": "¡Aquí,",
+    "inicio": 0.43,
+    "fin": 1.08
+   },
+   {
+    "t": "aquí!",
+    "inicio": 1.08,
+    "fin": 1.58
+   }
+  ]
+ },
+ "p2": {
+  "quien": "colega",
+  "texto": "¡No, tú no! ¡El de detrás!",
+  "archivo": "p2.wav",
+  "segundos": 2.33,
+  "palabras": [
+   {
+    "t": "¡No,",
+    "inicio": 0.04,
+    "fin": 0.34
+   },
+   {
+    "t": "tú",
+    "inicio": 0.34,
+    "fin": 0.56
+   },
+   {
+    "t": "no!",
+    "inicio": 0.56,
+    "fin": 0.87
+   },
+   {
+    "t": "¡El",
+    "inicio": 0.87,
+    "fin": 1.18
+   },
+   {
+    "t": "de",
+    "inicio": 1.18,
+    "fin": 1.64
+   },
+   {
+    "t": "detrás!",
+    "inicio": 1.64,
+    "fin": 2.21
+   }
+  ]
+ },
+ "p3": {
+  "quien": "colega",
+  "texto": "Oye, esa planta es mía.",
+  "archivo": "p3.wav",
+  "segundos": 1.8,
+  "palabras": [
+   {
+    "t": "Oye,",
+    "inicio": 0.04,
+    "fin": 0.29
+   },
+   {
+    "t": "esa",
+    "inicio": 0.29,
+    "fin": 0.81
+   },
+   {
+    "t": "planta",
+    "inicio": 0.81,
+    "fin": 1.3
+   },
+   {
+    "t": "es",
+    "inicio": 1.3,
+    "fin": 1.5
+   },
+   {
+    "t": "mía.",
+    "inicio": 1.5,
+    "fin": 1.69
+   }
+  ]
+ },
+ "p4": {
+  "quien": "colega",
+  "texto": "¡Venga, hasta luego!",
+  "archivo": "p4.wav",
+  "segundos": 1.48,
+  "palabras": [
+   {
+    "t": "¡Venga,",
+    "inicio": 0.05,
+    "fin": 0.48
+   },
+   {
+    "t": "hasta",
+    "inicio": 0.48,
+    "fin": 0.94
+   },
+   {
+    "t": "luego!",
+    "inicio": 0.94,
+    "fin": 1.37
+   }
+  ]
+ },
+ "y1": {
+  "quien": "yoni",
+  "texto": "Me saluda a mí. Qué majo.",
+  "archivo": "y1.wav",
+  "segundos": 2.24,
+  "palabras": [
+   {
+    "t": "Me",
+    "inicio": 0.04,
+    "fin": 0.27
+   },
+   {
+    "t": "saluda",
+    "inicio": 0.27,
+    "fin": 0.79
+   },
+   {
+    "t": "a",
+    "inicio": 0.79,
+    "fin": 0.96
+   },
+   {
+    "t": "mí.",
+    "inicio": 0.96,
+    "fin": 1.48
+   },
+   {
+    "t": "Qué",
+    "inicio": 1.48,
+    "fin": 1.73
+   },
+   {
+    "t": "majo.",
+    "inicio": 1.73,
+    "fin": 2.13
+   }
+  ]
+ },
+ "y2": {
+  "quien": "yoni",
+  "texto": "No era a mí.",
+  "archivo": "y2.wav",
+  "segundos": 1.1,
+  "palabras": [
+   {
+    "t": "No",
+    "inicio": 0.04,
+    "fin": 0.29
+   },
+   {
+    "t": "era",
+    "inicio": 0.29,
+    "fin": 0.62
+   },
+   {
+    "t": "a",
+    "inicio": 0.62,
+    "fin": 0.8
+   },
+   {
+    "t": "mí.",
+    "inicio": 0.8,
+    "fin": 0.98
+   }
+  ]
+ },
+ "y3": {
+  "quien": "yoni",
+  "texto": "Baja la mano. Despacio. Que no se note.",
+  "archivo": "y3.wav",
+  "segundos": 2.96,
+  "palabras": [
+   {
+    "t": "Baja",
+    "inicio": 0.04,
+    "fin": 0.2
+   },
+   {
+    "t": "la",
+    "inicio": 0.2,
+    "fin": 0.31
+   },
+   {
+    "t": "mano.",
+    "inicio": 0.31,
+    "fin": 0.58
+   },
+   {
+    "t": "Despacio.",
+    "inicio": 0.58,
+    "fin": 1.55
+   },
+   {
+    "t": "Que",
+    "inicio": 1.55,
+    "fin": 2.29
+   },
+   {
+    "t": "no",
+    "inicio": 2.29,
+    "fin": 2.45
+   },
+   {
+    "t": "se",
+    "inicio": 2.45,
+    "fin": 2.56
+   },
+   {
+    "t": "note.",
+    "inicio": 2.56,
+    "fin": 2.84
+   }
+  ]
+ },
+ "y4": {
+  "quien": "yoni",
+  "texto": "¿Por qué no baja?",
+  "archivo": "y4.wav",
+  "segundos": 0.96,
+  "palabras": [
+   {
+    "t": "¿Por",
+    "inicio": 0.04,
+    "fin": 0.29
+   },
+   {
+    "t": "qué",
+    "inicio": 0.29,
+    "fin": 0.44
+   },
+   {
+    "t": "no",
+    "inicio": 0.44,
+    "fin": 0.6
+   },
+   {
+    "t": "baja?",
+    "inicio": 0.6,
+    "fin": 0.84
+   }
+  ]
+ },
+ "y5": {
+  "quien": "yoni",
+  "texto": "El móvil. Saludabas a alguien por el móvil.",
+  "archivo": "y5.wav",
+  "segundos": 2.24,
+  "palabras": [
+   {
+    "t": "El",
+    "inicio": 0.04,
+    "fin": 0.17
+   },
+   {
+    "t": "móvil.",
+    "inicio": 0.17,
+    "fin": 0.38
+   },
+   {
+    "t": "Saludabas",
+    "inicio": 0.38,
+    "fin": 1.2
+   },
+   {
+    "t": "a",
+    "inicio": 1.2,
+    "fin": 1.29
+   },
+   {
+    "t": "alguien",
+    "inicio": 1.29,
+    "fin": 1.61
+   },
+   {
+    "t": "por",
+    "inicio": 1.61,
+    "fin": 1.78
+   },
+   {
+    "t": "el",
+    "inicio": 1.78,
+    "fin": 1.92
+   },
+   {
+    "t": "móvil.",
+    "inicio": 1.92,
+    "fin": 2.13
+   }
+  ]
+ },
+ "y6": {
+  "quien": "yoni",
+  "texto": "Nadie saluda por el móvil.",
+  "archivo": "y6.wav",
+  "segundos": 1.56,
+  "palabras": [
+   {
+    "t": "Nadie",
+    "inicio": 0.04,
+    "fin": 0.35
+   },
+   {
+    "t": "saluda",
+    "inicio": 0.35,
+    "fin": 0.72
+   },
+   {
+    "t": "por",
+    "inicio": 0.72,
+    "fin": 0.94
+   },
+   {
+    "t": "el",
+    "inicio": 0.94,
+    "fin": 1.16
+   },
+   {
+    "t": "móvil.",
+    "inicio": 1.16,
+    "fin": 1.43
+   }
+  ]
+ },
+ "y7": {
+  "quien": "yoni",
+  "texto": "A la planta. Estabas saludando a la planta.",
+  "archivo": "y7.wav",
+  "segundos": 2.29,
+  "palabras": [
+   {
+    "t": "A",
+    "inicio": 0.04,
+    "fin": 0.12
+   },
+   {
+    "t": "la",
+    "inicio": 0.12,
+    "fin": 0.27
+   },
+   {
+    "t": "planta.",
+    "inicio": 0.27,
+    "fin": 0.89
+   },
+   {
+    "t": "Estabas",
+    "inicio": 0.89,
+    "fin": 1.24
+   },
+   {
+    "t": "saludando",
+    "inicio": 1.24,
+    "fin": 1.61
+   },
+   {
+    "t": "a",
+    "inicio": 1.61,
+    "fin": 1.7
+   },
+   {
+    "t": "la",
+    "inicio": 1.7,
+    "fin": 1.82
+   },
+   {
+    "t": "planta.",
+    "inicio": 1.82,
+    "fin": 2.15
+   }
+  ]
+ },
+ "y8": {
+  "quien": "yoni",
+  "texto": "Ahora saludo a desconocidos y robo plantas.",
+  "archivo": "y8.wav",
+  "segundos": 2.79,
+  "palabras": [
+   {
+    "t": "Ahora",
+    "inicio": 0.04,
+    "fin": 0.36
+   },
+   {
+    "t": "saludo",
+    "inicio": 0.36,
+    "fin": 0.74
+   },
+   {
+    "t": "a",
+    "inicio": 0.74,
+    "fin": 0.86
+   },
+   {
+    "t": "desconocidos",
+    "inicio": 0.86,
+    "fin": 1.59
+   },
+   {
+    "t": "y",
+    "inicio": 1.59,
+    "fin": 1.75
+   },
+   {
+    "t": "robo",
+    "inicio": 1.75,
+    "fin": 2.02
+   },
+   {
+    "t": "plantas.",
+    "inicio": 2.02,
+    "fin": 2.67
+   }
+  ]
+ },
+ "y9": {
+  "quien": "yoni",
+  "texto": "Esta vez no pico. Será a otro.",
+  "archivo": "y9.wav",
+  "segundos": 2.11,
+  "palabras": [
+   {
+    "t": "Esta",
+    "inicio": 0.04,
+    "fin": 0.33
+   },
+   {
+    "t": "vez",
+    "inicio": 0.33,
+    "fin": 0.51
+   },
+   {
+    "t": "no",
+    "inicio": 0.51,
+    "fin": 0.65
+   },
+   {
+    "t": "pico.",
+    "inicio": 0.65,
+    "fin": 1.43
+   },
+   {
+    "t": "Será",
+    "inicio": 1.43,
+    "fin": 1.62
+   },
+   {
+    "t": "a",
+    "inicio": 1.62,
+    "fin": 1.72
+   },
+   {
+    "t": "otro.",
+    "inicio": 1.72,
+    "fin": 2
+   }
+  ]
+ },
+ "y10": {
+  "quien": "yoni",
+  "texto": "Era a mí.",
+  "archivo": "y10.wav",
+  "segundos": 0.75,
+  "palabras": [
+   {
+    "t": "Era",
+    "inicio": 0.04,
+    "fin": 0.33
+   },
+   {
+    "t": "a",
+    "inicio": 0.33,
+    "fin": 0.49
+   },
+   {
+    "t": "mí.",
+    "inicio": 0.49,
+    "fin": 0.64
+   }
+  ]
+ }
+}
