@@ -37,6 +37,6 @@ dice que no queda cupo, se apunta en `POSES.md` y se termina. Nunca se compra na
 5. **Mirar.** Pega las seis poses sobre un color vivo en una sola imagen y ábrela. Tiene que haber seis figuras enteras, sin bordes verdes ni trozos
    sueltos; Yoni, con su cara de siempre; manos y objetos, bien hechos; y cada pose, la que se pidió. Compara con una hoja antigua. Si falla algo, se
    repite una vez diciendo qué corregir. Si sigue mal, no se guarda: se apunta por qué.
-6. **Voz.** Un personaje nuevo que habla necesita `nombre` en `videos/voces.json`. Si no lo tiene, dilo en `POSES.md`: no elijas tú una.
+6. **Voz.** Un personaje nuevo que habla necesita su lista `voces` en `videos/voces.json` (`madre` ya la tiene). Si no la tiene, dilo en `POSES.md`: no elijas tú una.
 7. **Apuntar.** En `POSES.md`: poses y fondos nuevos en «Lo que hay», con su ID de Canva, y la petición en `Hecho`. En Notion, en la fila de esa idea, añade a la
    «Nota»: «Dibujos listos». No cambies el Estado. Commit y push.
