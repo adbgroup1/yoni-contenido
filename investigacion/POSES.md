@@ -21,3 +21,4 @@ Dibujarlos necesita ChatGPT en el Mac. Aquí se ve qué hay y se pide lo que fal
 
 | Fecha | Para qué idea | Poses o fondo | Estado |
 |---|---|---|---|
+| 28 dic 2026 | V07 Llueve y eres de cartón | **Yoni mojado (6):** quieto con gotas, careta algo doblada, careta muy doblada, caminando encogido, mirando arriba, mirando un móvil. **Marta (6):** quieta, habla, móvil, paraguas, señala, brazos cruzados. **Fondo:** calle con portal y cielo gris | Pendiente |
