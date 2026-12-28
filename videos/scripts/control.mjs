@@ -22,6 +22,15 @@ export function revisar(g, raiz = "public") {
   if (g.planos?.length && !g.planos.some((p) => p.muda)) a.push("ninguna pausa con la música cortada");
   if (g.fondo && !existsSync(`${raiz}/fondos/${g.fondo}.png`)) f.push(`falta el fondo ${g.fondo}.png`);
   for (const p of g.planos ?? []) for (const lado of ["yoni", "otro"]) for (const pose of [p[lado]].flat()) if (pose && !existsSync(`${raiz}/sprites/${g.reparto?.[lado]}/${pose}.png`)) f.push(`falta la pose ${g.reparto?.[lado]}/${pose}`);
+  // Variedad (desde V06): cada personaje que no es Yoni lleva una voz de su lista que no haya sonado en los 3 vídeos anteriores.
+  const num = Number(/^V(\d+)$/.exec(g.id ?? "")?.[1] ?? 0); if (num >= 6) {
+    const fichas = JSON.parse(readFileSync("voces.json", "utf8")).personajes, otras = (x) => (x.tomas ?? []).filter((t) => t.quien !== "yoni");
+    const antes = [1, 2, 3].map((n) => `guiones/V${String(num - n).padStart(2, "0")}.json`).filter((x) => existsSync(x)).map((x) => JSON.parse(readFileSync(x)));
+    const oidas = antes.flatMap((x) => otras(x).map((t) => t.voz ?? fichas[t.quien]?.voces?.[0]));
+    for (const t of otras(g)) { const lista = fichas[t.quien]?.voces ?? [], libres = lista.filter((n) => !oidas.includes(n));
+      if (!lista.includes(t.voz)) f.push(`«${t.quien}» necesita «voz» en su toma, de voces.json: ${libres.join(" | ")}`);
+      else if (oidas.includes(t.voz) && libres.length) f.push(`la voz «${t.voz}» ya sonó en los 3 vídeos anteriores; usa: ${libres.join(" | ")}`); }
+    if (antes[0] && antes[0].reparto?.otro && antes[0].reparto.otro === g.reparto?.otro) a.push(`repite personaje («${g.reparto.otro}») con el vídeo anterior: cámbialo si la idea lo permite`); }
   const v = `${raiz}/voz/${g.id}/voz.json`; if (existsSync(v)) { const z = JSON.parse(readFileSync(v)); for (const { id, x } of frases) if (z[id]?.texto !== x) f.push(`la voz de ${id} no corresponde al texto: vuelve a cortarla`);
     const s = (g.planos ?? []).reduce((t, p) => t + (p.voz ? (p.antes ?? .12) + (z[p.voz]?.segundos ?? 0) + (p.despues ?? .12) : p.seg ?? .6), 0); if (s < 20 || s > 45) f.push(`dura ${s.toFixed(1)} s (entre 20 y 45)`); }
   return { fallos: [...new Set(f)], avisos: [...new Set(a)] };

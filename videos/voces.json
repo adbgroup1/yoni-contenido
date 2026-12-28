@@ -1,5 +1,5 @@
 {
- "nota": "SIEMPRE español de España. Yoni = su voz interior (solo se oye por dentro; no mueve la boca). Se generan en la web de ElevenLabs con eleven_v4: una toma por personaje, frases separadas por [long pause], y se parten con scripts/cortar-voz.mjs. Los IDs no son secretos; faltan los de Tony y Olivia.",
+ "nota": "SIEMPRE español de España. Yoni = su voz interior y es SIEMPRE la misma: es su seña de identidad. Los demás rotan: el guion elige una voz de la lista del personaje (campo «voz» de la toma) y control.mjs no deja repetir ninguna de los 3 vídeos anteriores. Los IDs se apuntan solos en «ids»; no son secretos.",
  "modelo": "eleven_v4",
  "ajustes": {
   "stability": 0.6,
@@ -13,24 +13,39 @@
    "nombre": "Tony - Expressive, Fast and Spontaneous"
   },
   "peluquera": {
-   "id": null,
-   "nombre": "Olivia - Friendly & Natural"
+   "voces": [
+    "Olivia - Friendly & Natural",
+    "Raquel - Young, Bright and Cheerful",
+    "Lydia - Warm, Energetic and Confident"
+   ]
   },
   "dani": {
-   "id": null,
-   "say": "Eddy (Spanish (Spain))"
+   "voces": [
+    "Dani - Hurried, Dynamic and Engaging",
+    "Marco - Young, Conversational, Friendly",
+    "Daniel - Young & Incredibly Natural"
+   ]
   },
   "marta": {
-   "id": null,
-   "nombre": "Gala - Fresh, Energetic & Spontaneous"
+   "voces": [
+    "Gala - Fresh, Energetic & Spontaneous",
+    "Raquel - Young, Bright and Cheerful",
+    "Sara Martin - Young and Reflective",
+    "Sofia - Natural Conversations"
+   ]
   },
   "madre": {
-   "id": null,
-   "say": "Shelley (Spanish (Spain))"
+   "voces": [
+    "Lydia - Warm, Energetic and Confident",
+    "Sira - Warm & Confident Storyteller"
+   ]
   },
   "jefe": {
-   "id": null,
-   "say": "Rocko (Spanish (Spain))"
+   "voces": [
+    "Martin Osborne - Mature and Polished",
+    "Roger - Calm, Clear and Neutral",
+    "Luca - Expressive"
+   ]
   },
   "narrador": {
    "id": "WWVK6dYMrl0ZHnHT7cRj",
@@ -39,12 +54,25 @@
    "nota": "Ya no se usa: el narrador documental se retiró el 26 dic 2026"
   },
   "vecino": {
-   "id": null,
-   "nombre": "Pepe Hidalgo - Spain Spanish"
+   "voces": [
+    "Pepe Hidalgo - Spain Spanish",
+    "Martin Osborne - Mature and Polished",
+    "Roger - Calm, Clear and Neutral",
+    "Luca - Expressive"
+   ]
   },
   "colega": {
-   "id": "nMPrFLO7QElx9wTR0JGo",
-   "nombre": "Ginyin - Energetic, Clear and Engaging"
+   "voces": [
+    "Ginyin - Energetic, Clear and Engaging",
+    "Dani - Hurried, Dynamic and Engaging",
+    "Gabriel Blanco - Energetic and Engaging",
+    "Carlos - Dynamic, Bright and Expressive",
+    "Antonio - Young and Expressive"
+   ]
   }
+ },
+ "ids": {
+  "Tony - Expressive, Fast and Spontaneous": "851ejYcv2BoNPjrkw93G",
+  "Ginyin - Energetic, Clear and Engaging": "nMPrFLO7QElx9wTR0JGo"
  }
 }

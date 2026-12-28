@@ -14,7 +14,8 @@ el vídeo del día: sigue con el `Guion` más antiguo.
 2. **Poses.** Si faltan: pídelas en `investigacion/POSES.md`; las dibuja el agente de dibujo (`yoni-dibujo`).
 3. **Voces** (en la nube): `node scripts/tomas.mjs <ID>`, `node scripts/cortar-voz.mjs <ID>` y `node scripts/oir.mjs <ID>`. Nadie más las va a oír:
    si `oir.mjs` falla, `tomas.mjs <ID> --rehacer <personaje>` y otra vez, dos intentos como mucho. Sin su visto bueno, el vídeo no se aprueba.
-   Nunca se cambia una voz por otra parecida. Si `oir.mjs` sale con 3 (nadie contesta), deja el vídeo montado y subido en `Cambios` con la nota
+   La voz de Yoni no se cambia nunca. Si la voz de otro personaje no aparece en ElevenLabs, pon en su toma otra **de su lista** en `voces.json` que
+   no haya sonado en los 3 vídeos anteriores, y dilo; fuera de la lista, ninguna. Si `oir.mjs` sale con 3 (nadie contesta), deja el vídeo montado y subido en `Cambios` con la nota
    «Falta comprobar las voces»: el siguiente turno lo retoma.
 4. `sh scripts/render.sh <ID> 18`. El vídeo se registra solo.
 5. **Mira `out/<ID>-hoja.jpg` y, aparte, el fotograma 0, el cambio de cada pose y el último.** Comprueba:

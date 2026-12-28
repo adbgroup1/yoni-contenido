@@ -101,7 +101,7 @@ Mejor si el último plano enlaza con el primero y el vídeo se puede ver en bucl
 - **Línea negra gruesa, colores planos.** Primeros planos muy cerrados para lo que piensa; plano medio para lo que pasa. Sin degradados, sombras difusas ni 3D. Un color de fondo por escena.
 - **Zona segura:** nada importante en los 220 px de arriba, los 420 de abajo, los 120 de la derecha ni los 60 de la izquierda.
 - **Subtítulos siempre**, grandes, de una a cuatro palabras. No tapan a Yoni.
-- **Voz** de `videos/voces.json`; **música y efectos**, solo de `videos/public/`, con su licencia apuntada. Los sonidos de moda
+- **Voz** de `videos/voces.json`: Yoni, siempre la misma; **los demás cambian de voz de un vídeo a otro** (Andrés, 28 dic). **música y efectos**, solo de `videos/public/`, con su licencia apuntada. Los sonidos de moda
   de TikTok no se usan: una cuenta que va a vender no tiene licencia para ellos.
 - El silencio también cuenta: en la pausa se corta la música.
 

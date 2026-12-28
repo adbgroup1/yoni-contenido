@@ -17,13 +17,14 @@ const buscar = async (nombre) => { // por nombre exacto: primero en la cuenta y 
 };
 for (const t of g.tomas) {
   if (existsSync(t.archivo) && !(op === "--rehacer" && solo === t.quien)) { console.log(`${t.quien}: ya hay toma`); continue; }
-  const p = voces.personajes[t.quien]; if (!p?.nombre) throw new Error(`«${t.quien}» no tiene voz en voces.json`);
+  const ficha = voces.personajes[t.quien], nombre = t.voz ?? ficha?.nombre ?? ficha?.voces?.[0]; if (!nombre) throw new Error(`«${t.quien}» no tiene voz en voces.json`);
+  const p = { ...ficha, nombre, id: voces.ids?.[nombre] };
   let dueno; if (!p.id) { const v = await buscar(p.nombre); p.id = v.id; dueno = v.dueno; }
   const text = t.frases.map(([, x, tono]) => `${tono ? `[${tono}] ` : ""}${x}`).join(" [long pause] ");
   const body = JSON.stringify({ text, model_id: p.modelo ?? voces.modelo, voice_settings: { ...voces.ajustes, ...p.ajustes } });
   const habla = () => pide(`/v1/text-to-speech/${p.id}?output_format=mp3_44100_128`, { method: "POST", body }); let r;
   try { r = await habla(); } catch (e) { if (!dueno) throw e; // una voz de la biblioteca puede pedir que se añada antes a la cuenta
     const j = await (await pide(`/v1/voices/add/${dueno}/${p.id}`, { method: "POST", body: JSON.stringify({ new_name: `YONI · ${p.nombre}`.slice(0, 60) }) })).json(); p.id = j.voice_id ?? p.id; r = await habla(); }
-  mkdirSync(dirname(t.archivo), { recursive: true }); const b = Buffer.from(await r.arrayBuffer()); writeFileSync(t.archivo, b); console.log(`${t.quien}: ${text.length} caracteres, ${(b.length / 16000).toFixed(1)} s`);
-  writeFileSync("voces.json", JSON.stringify(voces, null, 1) + "\n");
+  mkdirSync(dirname(t.archivo), { recursive: true }); const b = Buffer.from(await r.arrayBuffer()); writeFileSync(t.archivo, b); console.log(`${t.quien} (${nombre}): ${text.length} caracteres, ${(b.length / 16000).toFixed(1)} s`);
+  (voces.ids ??= {})[nombre] = p.id; writeFileSync("voces.json", JSON.stringify(voces, null, 1) + "\n");
 }
