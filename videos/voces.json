@@ -5,11 +5,11 @@
   "stability": 0.6,
   "similarity_boost": 0.8,
   "style": 0.15,
-  "speed": 1.0
+  "speed": 1
  },
  "personajes": {
   "yoni": {
-   "id": null,
+   "id": "851ejYcv2BoNPjrkw93G",
    "nombre": "Tony - Expressive, Fast and Spontaneous"
   },
   "peluquera": {
@@ -43,7 +43,7 @@
    "nombre": "Pepe Hidalgo - Spain Spanish"
   },
   "colega": {
-   "id": null,
+   "id": "nMPrFLO7QElx9wTR0JGo",
    "nombre": "Ginyin - Energetic, Clear and Engaging"
   }
  }

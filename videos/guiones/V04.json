@@ -96,7 +96,7 @@
    "antes": 0.05,
    "despues": 0.1,
    "musica": "travesura",
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -110,12 +110,13 @@
    "empuja": 1.15,
    "cam": "cara",
    "yoni": "mira",
-   "otro": "alegre"
+   "otro": "alegre",
+   "otroX": 980
   },
   {
    "seg": 0.6,
    "empuja": 1.0,
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -135,7 +136,7 @@
   {
    "voz": "p2",
    "cam": "otro",
-   "yoni": "mira",
+   "yoni": "ofrece",
    "otro": [
     "cruzado",
     "cruzado-habla"
@@ -145,7 +146,9 @@
      0,
      "entra"
     ]
-   ]
+   ],
+   "yoniX": 250,
+   "otroX": 850
   },
   {
    "voz": "y2",
@@ -161,12 +164,13 @@
      "rayon",
      -5
     ]
-   ]
+   ],
+   "otroX": 980
   },
   {
    "seg": 0.55,
    "musica": "tension",
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -186,7 +190,7 @@
   },
   {
    "seg": 0.55,
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -207,8 +211,8 @@
   {
    "voz": "y3",
    "empuja": 1.15,
-   "yoniX": 290,
-   "otroX": 850,
+   "yoniX": 240,
+   "otroX": 800,
    "cam": "mano",
    "yoni": "ofrece",
    "otro": "alegre",
@@ -276,7 +280,7 @@
   },
   {
    "seg": 0.6,
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -318,14 +322,15 @@
      "vibra",
      -5
     ]
-   ]
+   ],
+   "otroX": 980
   },
   {
    "voz": "y7",
    "yoniMov": "tiembla",
    "musica": "tension",
    "empuja": 1.12,
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",
@@ -347,7 +352,7 @@
    "musica": "travesura",
    "antes": 0.25,
    "cam": "otro",
-   "yoni": "mira",
+   "yoni": "ofrece",
    "otro": [
     "cruzado",
     "cruzado-habla"
@@ -358,7 +363,9 @@
      "alegre",
      -5
     ]
-   ]
+   ],
+   "yoniX": 250,
+   "otroX": 850
   },
   {
    "voz": "y8",
@@ -383,7 +390,7 @@
    "despues": 0.35,
    "muda": true,
    "empuja": 1.0,
-   "yoniX": 250,
+   "yoniX": 270,
    "otroX": 850,
    "cam": "medio",
    "yoni": "ofrece",

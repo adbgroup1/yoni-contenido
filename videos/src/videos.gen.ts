@@ -6,4 +6,6 @@ import gV02 from "../guiones/V02.json";
 import vV02 from "../public/voz/V02/voz.json";
 import gV03 from "../guiones/V03.json";
 import vV03 from "../public/voz/V03/voz.json";
-export const VIDEOS = [[gV01, vV01], [gV02, vV02], [gV03, vV03]] as unknown as [Guion, Record<string, Frase>][];
+import gV04 from "../guiones/V04.json";
+import vV04 from "../public/voz/V04/voz.json";
+export const VIDEOS = [[gV01, vV01], [gV02, vV02], [gV03, vV03], [gV04, vV04]] as unknown as [Guion, Record<string, Frase>][];

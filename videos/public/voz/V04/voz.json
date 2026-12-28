@@ -1,0 +1,436 @@
+{
+ "p1": {
+  "quien": "colega",
+  "texto": "¡Tío, hazme una foto! Solo una.",
+  "archivo": "p1.wav",
+  "segundos": 2.2,
+  "palabras": [
+   {
+    "t": "¡Tío,",
+    "inicio": 0.03,
+    "fin": 0.24
+   },
+   {
+    "t": "hazme",
+    "inicio": 0.24,
+    "fin": 0.65
+   },
+   {
+    "t": "una",
+    "inicio": 0.65,
+    "fin": 0.92
+   },
+   {
+    "t": "foto!",
+    "inicio": 0.92,
+    "fin": 1.47
+   },
+   {
+    "t": "Solo",
+    "inicio": 1.47,
+    "fin": 1.81
+   },
+   {
+    "t": "una.",
+    "inicio": 1.81,
+    "fin": 2.08
+   }
+  ]
+ },
+ "p2": {
+  "quien": "colega",
+  "texto": "Uy, salgo raro. Otra.",
+  "archivo": "p2.wav",
+  "segundos": 2.14,
+  "palabras": [
+   {
+    "t": "Uy,",
+    "inicio": 0.04,
+    "fin": 0.3
+   },
+   {
+    "t": "salgo",
+    "inicio": 0.3,
+    "fin": 0.84
+   },
+   {
+    "t": "raro.",
+    "inicio": 0.84,
+    "fin": 1.25
+   },
+   {
+    "t": "Otra.",
+    "inicio": 1.25,
+    "fin": 2.02
+   }
+  ]
+ },
+ "p3": {
+  "quien": "colega",
+  "texto": "Ahora una natural. Que yo no me entere.",
+  "archivo": "p3.wav",
+  "segundos": 2.2,
+  "palabras": [
+   {
+    "t": "Ahora",
+    "inicio": 0.04,
+    "fin": 0.32
+   },
+   {
+    "t": "una",
+    "inicio": 0.32,
+    "fin": 0.52
+   },
+   {
+    "t": "natural.",
+    "inicio": 0.52,
+    "fin": 0.89
+   },
+   {
+    "t": "Que",
+    "inicio": 0.89,
+    "fin": 1.3
+   },
+   {
+    "t": "yo",
+    "inicio": 1.3,
+    "fin": 1.46
+   },
+   {
+    "t": "no",
+    "inicio": 1.46,
+    "fin": 1.61
+   },
+   {
+    "t": "me",
+    "inicio": 1.61,
+    "fin": 1.76
+   },
+   {
+    "t": "entere.",
+    "inicio": 1.76,
+    "fin": 2.09
+   }
+  ]
+ },
+ "p4": {
+  "quien": "colega",
+  "texto": "¿Sabes qué? Me quedo con la primera.",
+  "archivo": "p4.wav",
+  "segundos": 2.16,
+  "palabras": [
+   {
+    "t": "¿Sabes",
+    "inicio": 0.05,
+    "fin": 0.36
+   },
+   {
+    "t": "qué?",
+    "inicio": 0.36,
+    "fin": 0.51
+   },
+   {
+    "t": "Me",
+    "inicio": 0.51,
+    "fin": 1
+   },
+   {
+    "t": "quedo",
+    "inicio": 1,
+    "fin": 1.31
+   },
+   {
+    "t": "con",
+    "inicio": 1.31,
+    "fin": 1.51
+   },
+   {
+    "t": "la",
+    "inicio": 1.51,
+    "fin": 1.67
+   },
+   {
+    "t": "primera.",
+    "inicio": 1.67,
+    "fin": 2.04
+   }
+  ]
+ },
+ "y1": {
+  "quien": "yoni",
+  "texto": "Una. Diez segundos y me voy.",
+  "archivo": "y1.wav",
+  "segundos": 1.66,
+  "palabras": [
+   {
+    "t": "Una.",
+    "inicio": 0.03,
+    "fin": 0.2
+   },
+   {
+    "t": "Diez",
+    "inicio": 0.2,
+    "fin": 0.78
+   },
+   {
+    "t": "segundos",
+    "inicio": 0.78,
+    "fin": 1.15
+   },
+   {
+    "t": "y",
+    "inicio": 1.15,
+    "fin": 1.25
+   },
+   {
+    "t": "me",
+    "inicio": 1.25,
+    "fin": 1.38
+   },
+   {
+    "t": "voy.",
+    "inicio": 1.38,
+    "fin": 1.55
+   }
+  ]
+ },
+ "y2": {
+  "quien": "yoni",
+  "texto": "Ha salido como es.",
+  "archivo": "y2.wav",
+  "segundos": 1.19,
+  "palabras": [
+   {
+    "t": "Ha",
+    "inicio": 0.04,
+    "fin": 0.2
+   },
+   {
+    "t": "salido",
+    "inicio": 0.2,
+    "fin": 0.59
+   },
+   {
+    "t": "como",
+    "inicio": 0.59,
+    "fin": 0.86
+   },
+   {
+    "t": "es.",
+    "inicio": 0.86,
+    "fin": 1.08
+   }
+  ]
+ },
+ "y3": {
+  "quien": "yoni",
+  "texto": "Foto cuarenta.",
+  "archivo": "y3.wav",
+  "segundos": 0.84,
+  "palabras": [
+   {
+    "t": "Foto",
+    "inicio": 0.04,
+    "fin": 0.33
+   },
+   {
+    "t": "cuarenta.",
+    "inicio": 0.33,
+    "fin": 0.73
+   }
+  ]
+ },
+ "y4": {
+  "quien": "yoni",
+  "texto": "Dile que no. Que tienes prisa.",
+  "archivo": "y4.wav",
+  "segundos": 1.78,
+  "palabras": [
+   {
+    "t": "Dile",
+    "inicio": 0.04,
+    "fin": 0.23
+   },
+   {
+    "t": "que",
+    "inicio": 0.23,
+    "fin": 0.48
+   },
+   {
+    "t": "no.",
+    "inicio": 0.48,
+    "fin": 0.99
+   },
+   {
+    "t": "Que",
+    "inicio": 0.99,
+    "fin": 1.18
+   },
+   {
+    "t": "tienes",
+    "inicio": 1.18,
+    "fin": 1.47
+   },
+   {
+    "t": "prisa.",
+    "inicio": 1.47,
+    "fin": 1.66
+   }
+  ]
+ },
+ "y5": {
+  "quien": "yoni",
+  "texto": "¿Por qué le estoy enseñando a posar?",
+  "archivo": "y5.wav",
+  "segundos": 1.81,
+  "palabras": [
+   {
+    "t": "¿Por",
+    "inicio": 0.04,
+    "fin": 0.32
+   },
+   {
+    "t": "qué",
+    "inicio": 0.32,
+    "fin": 0.46
+   },
+   {
+    "t": "le",
+    "inicio": 0.46,
+    "fin": 0.66
+   },
+   {
+    "t": "estoy",
+    "inicio": 0.66,
+    "fin": 0.92
+   },
+   {
+    "t": "enseñando",
+    "inicio": 0.92,
+    "fin": 1.35
+   },
+   {
+    "t": "a",
+    "inicio": 1.35,
+    "fin": 1.45
+   },
+   {
+    "t": "posar?",
+    "inicio": 1.45,
+    "fin": 1.7
+   }
+  ]
+ },
+ "y6": {
+  "quien": "yoni",
+  "texto": "Memoria llena. He borrado mis vacaciones.",
+  "archivo": "y6.wav",
+  "segundos": 2.56,
+  "palabras": [
+   {
+    "t": "Memoria",
+    "inicio": 0.04,
+    "fin": 0.36
+   },
+   {
+    "t": "llena.",
+    "inicio": 0.36,
+    "fin": 0.59
+   },
+   {
+    "t": "He",
+    "inicio": 0.59,
+    "fin": 0.71
+   },
+   {
+    "t": "borrado",
+    "inicio": 0.71,
+    "fin": 1.69
+   },
+   {
+    "t": "mis",
+    "inicio": 1.69,
+    "fin": 1.85
+   },
+   {
+    "t": "vacaciones.",
+    "inicio": 1.85,
+    "fin": 2.43
+   }
+  ]
+ },
+ "y7": {
+  "quien": "yoni",
+  "texto": "Foto trescientas doce.",
+  "archivo": "y7.wav",
+  "segundos": 1.35,
+  "palabras": [
+   {
+    "t": "Foto",
+    "inicio": 0.04,
+    "fin": 0.35
+   },
+   {
+    "t": "trescientas",
+    "inicio": 0.35,
+    "fin": 0.94
+   },
+   {
+    "t": "doce.",
+    "inicio": 0.94,
+    "fin": 1.22
+   }
+  ]
+ },
+ "y8": {
+  "quien": "yoni",
+  "texto": "La primera la he borrado.",
+  "archivo": "y8.wav",
+  "segundos": 1.28,
+  "palabras": [
+   {
+    "t": "La",
+    "inicio": 0.04,
+    "fin": 0.19
+   },
+   {
+    "t": "primera",
+    "inicio": 0.19,
+    "fin": 0.71
+   },
+   {
+    "t": "la",
+    "inicio": 0.71,
+    "fin": 0.83
+   },
+   {
+    "t": "he",
+    "inicio": 0.83,
+    "fin": 0.91
+   },
+   {
+    "t": "borrado.",
+    "inicio": 0.91,
+    "fin": 1.17
+   }
+  ]
+ },
+ "y9": {
+  "quien": "yoni",
+  "texto": "Foto uno.",
+  "archivo": "y9.wav",
+  "segundos": 0.65,
+  "palabras": [
+   {
+    "t": "Foto",
+    "inicio": 0.08,
+    "fin": 0.34
+   },
+   {
+    "t": "uno.",
+    "inicio": 0.34,
+    "fin": 0.52
+   }
+  ]
+ }
+}
