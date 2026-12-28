@@ -17,18 +17,25 @@ lim = Image.merge("RGB", (r, g2, b))
 gris = lim.convert("L"); oscuro = gris.point(lambda v: 255 if v < 70 else 0)   # guantes y tinta: gris neutro, no marrón
 if not color: lim.paste(Image.merge("RGB", (gris,) * 3), mask=oscuro)
 # islas: cada figura entera, aunque se salga de su celda
-S = 4; peq = alfa.resize((W // S, H // S)).filter(ImageFilter.MaxFilter(3)); px = peq.load(); w, h = peq.size
-marca = [[0] * w for _ in range(h)]; islas = []
-for y in range(h):
-    for x in range(w):
-        if px[x, y] > 60 and not marca[y][x]:
-            n = len(islas) + 1; q = deque([(x, y)]); marca[y][x] = n; pts = []
-            while q:
-                a, e = q.popleft(); pts.append((a, e))
-                for i, j in ((a+1, e), (a-1, e), (a, e+1), (a, e-1)):
-                    if 0 <= i < w and 0 <= j < h and px[i, j] > 60 and not marca[j][i]: marca[j][i] = n; q.append((i, j))
-            islas.append(pts)
-grandes = sorted((p for p in islas if len(p) > 400), key=len, reverse=True)[: c * f]
+def buscar(S, margen):
+    peq = alfa.resize((W // S, H // S))
+    if margen: peq = peq.filter(ImageFilter.MaxFilter(3))
+    px = peq.load(); w, h = peq.size
+    marca = [[0] * w for _ in range(h)]; islas = []
+    for y in range(h):
+        for x in range(w):
+            if px[x, y] > 60 and not marca[y][x]:
+                n = len(islas) + 1; q = deque([(x, y)]); marca[y][x] = n; pts = []
+                while q:
+                    a, e = q.popleft(); pts.append((a, e))
+                    for i, j in ((a+1, e), (a-1, e), (a, e+1), (a, e-1)):
+                        if 0 <= i < w and 0 <= j < h and px[i, j] > 60 and not marca[j][i]: marca[j][i] = n; q.append((i, j))
+                islas.append(pts)
+    return w, h, sorted((p for p in islas if len(p) > 400 * 16 // S ** 2), key=len, reverse=True)[: c * f]
+# si dos figuras casi se tocan salen pegadas: se repite con más detalle hasta que cuadren
+for S, margen in ((4, True), (4, False), (2, False)):
+    w, h, grandes = buscar(S, margen)
+    if len(grandes) == len(nombres): break
 caja = lambda p: (min(a for a, _ in p), min(e for _, e in p), max(a for a, _ in p) + 1, max(e for _, e in p) + 1)
 grandes.sort(key=lambda p: (int((caja(p)[1] + caja(p)[3]) / 2 / h * f), (caja(p)[0] + caja(p)[2])))
 def ancla(p):

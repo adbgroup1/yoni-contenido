@@ -1,7 +1,7 @@
 # Yoni del Cartón — para cualquier agente
 
 1. Lee `GUIA.md`: es la única guía. Si una regla cambia, se corrige allí y se borra la vieja.
-2. Cada agente tiene su skill en `.claude/skills/`: investigación → guion → producción → publicar, y vetos todos los días.
+2. Cada agente tiene su skill en `.claude/skills/`: investigación → dibujo → guion → producción → publicar, y vetos todos los días.
 3. El estado de cada vídeo está en `semanas/PARRILLA.md` y en Notion. **Si no coinciden, manda Notion:** Andrés veta allí.
 4. Repositorio público: ni claves, ni correos, ni datos personales. Nunca se imprime una clave. Nada de ALIGN se toca desde aquí.
 5. Se comparte el plan con ALIGN: **si no hay trabajo pendiente, se dice en una línea y se termina**, sin instalar nada.
@@ -19,5 +19,5 @@
 - **Metricool:** `blogId` **9292355**. Cualquier otra marca está prohibida.
 - **Render:** `cd videos && npm ci --no-audit --no-fund` y `sh scripts/render.sh <ID> 18`, que ya usa el Chromium de la nube. Si falta PIL,
   `pip install pillow`.
-- **No hay ChatGPT ni Chrome:** no se pueden dibujar poses ni fondos. Se trabaja con lo que hay en `videos/public/sprites/` y
-  `videos/public/fondos/`; lo que haga falta se pide en `investigacion/POSES.md` y se dibuja en el Mac con Andrés.
+- **Poses y fondos:** los dibuja el agente de dibujo con Canva (skill `yoni-dibujo`), los lunes. Los demás usan lo que hay en
+  `videos/public/sprites/` y `videos/public/fondos/`, y piden lo que falte en `investigacion/POSES.md`.

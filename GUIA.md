@@ -95,7 +95,7 @@ Mejor si el último plano enlaza con el primero y el vídeo se puede ver en bucl
 
 ## Imagen y sonido
 
-- **1080 × 1920, 30 fps. Personajes y fondos, dibujados en ChatGPT** en una hoja con fondo verde croma; se recortan con
+- **1080 × 1920, 30 fps. Personajes y fondos, dibujados con IA** (Canva en la nube o ChatGPT en el Mac) en una hoja con fondo verde croma; se recortan con
   `videos/scripts/sprites.py`, se guardan en `videos/public/sprites/` y se animan en Remotion (`videos/src/PorDentro.tsx`). Antes de
   pedir una pose, se mira si ya existe.
 - **Línea negra gruesa, colores planos.** Primeros planos muy cerrados para lo que piensa; plano medio para lo que pasa. Sin degradados, sombras difusas ni 3D. Un color de fondo por escena.

@@ -11,8 +11,7 @@ Pasa `node scripts/oir.mjs <ID>` (sin `npm ci`): si da el visto bueno, `Aprobado
 el vídeo del día: sigue con el `Guion` más antiguo.
 
 1. `node scripts/control.mjs <ID>`. Si falla, vuelve al guion.
-2. **Poses.** Si faltan: hoja de 3 × 2 en ChatGPT, fondo verde liso, con una hoja anterior como referencia de estilo. Después,
-   `python3 scripts/sprites.py <hoja> <carpeta> 3 2 <seis nombres>` (`--color` si el personaje tiene marrones oscuros).
+2. **Poses.** Si faltan: pídelas en `investigacion/POSES.md`; las dibuja el agente de dibujo (`yoni-dibujo`).
 3. **Voces** (en la nube): `node scripts/tomas.mjs <ID>`, `node scripts/cortar-voz.mjs <ID>` y `node scripts/oir.mjs <ID>`. Nadie más las va a oír:
    si `oir.mjs` falla, `tomas.mjs <ID> --rehacer <personaje>` y otra vez, dos intentos como mucho. Sin su visto bueno, el vídeo no se aprueba.
    Nunca se cambia una voz por otra parecida. Si `oir.mjs` sale con 3 (nadie contesta), deja el vídeo montado y subido en `Cambios` con la nota
@@ -26,7 +25,7 @@ el vídeo del día: sigue con el `Guion` más antiguo.
 6. Nota de 0 a 10. Con 8 o más, copia el MP4 a `media/<AAAA-Wsemana>/<ID>-<titulo-corto>.mp4`, súbelo, comprueba con `curl -sI` que su
    dirección raw responde 200, ponla en «Enlace vídeo» y marca `Aprobado`. Si no, se rehace una vez; si sigue por debajo, `Cambios` con el motivo.
 
-**Si faltan poses o voces y no hay forma de generarlas** (en la nube no hay ChatGPT), no se improvisa: se apunta en la nota y se pasa al
+**Si faltan poses o voces**, no se improvisa: se apunta en la nota y se pasa al
 siguiente guion que use material ya hecho.
 
 **Recursos de la plantilla** (`guiones/V02.json`, `V03.json` y `V04.json` son ejemplos): `contador` dibuja una cifra que escala («FOTO 312»), `anda` mueve la calle, `yoniX` y `otroX` separan a los
