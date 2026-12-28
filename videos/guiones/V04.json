@@ -131,7 +131,8 @@
      0.3,
      "parpadeo"
     ]
-   ]
+   ],
+   "contador": "FOTO 1"
   },
   {
    "voz": "p2",
@@ -186,7 +187,8 @@
      "toc",
      -4
     ]
-   ]
+   ],
+   "contador": "FOTO 12"
   },
   {
    "seg": 0.55,
@@ -206,7 +208,8 @@
      "toc",
      -4
     ]
-   ]
+   ],
+   "contador": "FOTO 26"
   },
   {
    "voz": "y3",
@@ -226,7 +229,8 @@
      0.2,
      "contador"
     ]
-   ]
+   ],
+   "contador": "FOTO 40"
   },
   {
    "voz": "y4",
@@ -257,7 +261,8 @@
      "muelle",
      -5
     ]
-   ]
+   ],
+   "contador": "FOTO 97"
   },
   {
    "voz": "p3",
@@ -306,7 +311,8 @@
      "toc",
      -4
     ]
-   ]
+   ],
+   "contador": "FOTO 184"
   },
   {
    "voz": "y6",
@@ -345,7 +351,8 @@
      0.2,
      "contador"
     ]
-   ]
+   ],
+   "contador": "FOTO 312"
   },
   {
    "voz": "p4",
@@ -411,7 +418,8 @@
      "triste",
      -4
     ]
-   ]
+   ],
+   "contador": "FOTO 1"
   }
  ]
 }

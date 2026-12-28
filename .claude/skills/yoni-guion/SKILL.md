@@ -21,3 +21,5 @@ description: Agente 2 de Yoni. Convierte las tres mejores ideas de la semana en 
 5. Puntúa de 0 a 10 gancho, identificación, escalada, remate y ganas de mandarlo. La nota es la **más baja** de las cinco. Menos de 8: se rehace.
 6. `cd videos && node scripts/control.mjs <ID>` tiene que salir en verde. En la nube fallará solo
    por la voz, que aún no existe: es normal. Luego, estado `Guion`.
+
+**Contador:** si la gracia es una cifra que sube (serie «Solo una»), pon `"contador": "FOTO 40"` en los planos donde cambia, y que coincida con lo que se dice. Ejemplo: `guiones/V04.json`.

@@ -7,7 +7,7 @@ const { fontFamily } = loadFont("normal", { weights: ["400"], subsets: ["latin"]
 type Palabra = { t: string; inicio: number; fin: number };
 export type Frase = { quien: string; texto: string; archivo: string; segundos: number; palabras: Palabra[] };
 type Camara = "medio" | "pie" | "cara" | "ojo" | "mano" | "otro";
-export type Plano = { voz?: string; antes?: number; despues?: number; seg?: number; cam: Camara; empuja?: number; yoni: string; yoniMov?: "asiente" | "tiembla" | "anda"; otro: string | [string, string]; otroMov?: "corta" | "anda"; otroDer?: boolean; anda?: boolean; otroX?: number; yoniX?: number; sfx?: [number, Efecto, number?][]; trozos?: boolean; sacude?: number; muda?: boolean; musica?: Pista };
+export type Plano = { contador?: string; voz?: string; antes?: number; despues?: number; seg?: number; cam: Camara; empuja?: number; yoni: string; yoniMov?: "asiente" | "tiembla" | "anda"; otro: string | [string, string]; otroMov?: "corta" | "anda"; otroDer?: boolean; anda?: boolean; otroX?: number; yoniX?: number; sfx?: [number, Efecto, number?][]; trozos?: boolean; sacude?: number; muda?: boolean; musica?: Pista };
 export type Guion = { id: string; fondo: string; reparto: { yoni: string; otro: string }; suelo?: number; fondoAncho?: number; fondoY?: number; planos: Plano[] };
 export const montar = (g: Guion, voz: Record<string, Frase>) => { let t = 0; return g.planos.map((p) => { const a = p.antes ?? 0.12, s = p.voz ? a + voz[p.voz].segundos + (p.despues ?? 0.12) : p.seg ?? 0.6, r = { ...p, en: t, hasta: t + s, habla: t + a }; t += s; return r; }); };
 export const duracion = (g: Guion, voz: Record<string, Frase>) => montar(g, voz).at(-1)!.hasta;
@@ -35,6 +35,11 @@ const Subtitulos: React.FC<{ frase: Frase; en: number }> = ({ frase, en }) => {
   return <div style={{ position: "absolute", left: 70, right: 130, top: 290, minHeight: 230, display: "flex", alignItems: "center", justifyContent: "center", flexWrap: "wrap", gap: "0 24px", fontFamily, fontSize: dentro ? 118 : 104, lineHeight: 1.04, textAlign: "center", transform: `scale(${0.82 + 0.18 * sale}) rotate(${dentro ? -1.5 : 1}deg)` }}>
     {G.map((p, j) => { const viva = t >= p.inicio && t < p.fin + 0.05; return <span key={j} style={{ color: dentro ? (viva ? "#FFD43B" : "#fff") : viva ? "#fff" : "#FFB3DA", WebkitTextStroke: "20px #111", paintOrder: "stroke fill", transform: `translateY(${viva ? -8 : 0}px)`, display: "inline-block" }}>{p.t}</span>; })}</div>;
 };
+/** Contador en una chapa, encima de los subtítulos: rebota cada vez que cambia. */
+const Contador: React.FC<{ texto: string; desde: number }> = ({ texto, desde }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig(), e = spring({ frame: f - Math.round(desde * fps), fps, config: { damping: 9, stiffness: 260, mass: 0.5 } });
+  return <div style={{ position: "absolute", top: 165, left: 0, right: 60, display: "flex", justifyContent: "center" }}><div style={{ fontFamily, fontSize: 74, lineHeight: 1, color: "#111", background: "#fff", border: "9px solid #111", borderRadius: 26, padding: "12px 34px", transform: `scale(${1.25 - 0.25 * e}) rotate(-2deg)` }}>{texto}</div></div>;
+};
 export const PorDentro: React.FC<{ guion: Guion; voz: Record<string, Frase> }> = ({ guion: g, voz }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig(), t = f / fps, P = montar(g, voz), i = Math.max(0, P.findIndex((p) => t < p.hasta)), p = t >= P.at(-1)!.hasta ? P.at(-1)! : P[i];
   const prim = (campo: "yoni" | "otro") => { let j = P.indexOf(p); while (j > 0 && String(P[j - 1][campo]) === String(p[campo])) j--; return P[j].en - (j ? 0 : 1); };
@@ -56,6 +61,7 @@ export const PorDentro: React.FC<{ guion: Guion; voz: Record<string, Frase> }> =
       {P.map((q, j) => q.trozos && t >= q.en && t < q.en + 2 ? <Trozos key={j} desde={q.en} /> : null)}
     </div>
     {p.cam === "ojo" && <AbsoluteFill style={{ boxShadow: "inset 0 0 260px 90px rgba(0,0,0,.55)" }} />}
+    {p.contador && <Contador texto={p.contador} desde={P[P.findIndex((q, j) => j <= P.indexOf(p) && P.slice(j, P.indexOf(p) + 1).every((w) => w.contador === p.contador))].en} />}
     {fr && t >= p.habla - 0.03 && <Subtitulos frase={fr} en={p.habla} />}
     {P.filter((q) => q.voz).map((q) => <Voz key={q.voz} src={`voz/${g.id}/${voz[q.voz!].archivo}`} en={q.habla} />)}
     {pistas.map((m) => <Musica key={m} pista={m} habla={habla} calla={P.filter((q, j) => q.muda || pistaDe(j) !== m).map((q) => [q.en, q.hasta])} />)}
