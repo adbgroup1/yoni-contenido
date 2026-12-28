@@ -15,5 +15,6 @@ description: Agente 4 de Yoni. Programa en Metricool los vídeos aprobados, solo
    category COMEDY, isAiGeneratedContent true}; `tiktokData` {title, privacyOption PUBLIC_TO_EVERYONE, isAigc true}; `facebookData` {type REEL, title}.
 6. Lee después lo programado con `getScheduledPosts`: cuenta, hora, texto y vídeo. Solo entonces, `Programado`.
 
-**Enlace del vídeo:** copia el MP4 a `media/<año>-W<semana>/`, súbelo a `main` y usa su dirección de `raw.githubusercontent.com`.
+**Enlace del vídeo:** copia el MP4 a `media/<año>-W<semana>/`, súbelo a `main` y usa su dirección de `raw.githubusercontent.com` **con el commit en vez de `main`**
+(`…/yoni-contenido/<git rev-parse HEAD>/media/…`): con `main`, GitHub puede servir unos minutos la versión anterior.
 Metricool guarda su propia copia: compara su `shasum` con el original. Antes de programar, `getScheduledPosts` para no duplicar.
