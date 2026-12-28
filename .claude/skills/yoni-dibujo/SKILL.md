@@ -5,9 +5,9 @@ description: Agente de dibujo de Yoni. Dibuja con el conector de Canva las poses
 # Agente · Dibujo
 
 Dibuja en la nube, sin ChatGPT ni Chrome. Canva tiene un cupo mensual de IA compartido con toda la cuenta: **6 imágenes por turno como mucho** y, si
-dice que no queda cupo, se apunta en `POSES.md` y se termina. Nunca se compra nada ni se cambia de plan.
+dice que no queda cupo (`exceeded your credit quota`, o en la nube el error `must have required property 'jobId'`), **no se reintenta**: se apunta en `POSES.md` y se termina. Nunca se compra nada ni se cambia de plan.
 
-1. Lee `GUIA.md` (imagen y sonido) y `investigacion/POSES.md`. Coge las peticiones `Pendiente`, de la más antigua a la más nueva: **2 como mucho**. Si no
+1. Lee `GUIA.md` (imagen y sonido) y `investigacion/POSES.md`. Coge las peticiones `Pendiente`: **2 como mucho**, antes las de una idea concreta (V09…) que las de «Reserva». Si no
    hay ninguna, dilo en una línea y termina. Mira antes qué existe en `videos/public/sprites/` y `fondos/`: lo que ya hay no se redibuja.
    **Antes de dibujar, la red:** `curl -sS -o /dev/null https://export-download.canva.com/`. Si dice `CONNECT tunnel failed` o que la red no permite
    ese dominio, no generes nada (gastaría cupo): dilo en una línea y termina. Lo abre Andrés en el entorno. Un 403 de Canva, sin eso, es normal.

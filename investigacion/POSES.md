@@ -29,7 +29,5 @@ Los dibuja en la nube el agente de dibujo (skill `yoni-dibujo`), los lunes. Aqu�
 | 28 dic 2026 | Reserva: cualquier idea de comida o cañas | **Yoni bar (6):** asiente, se ríe falso con la mano en la tripa, brazos caídos de derrota, manos en la cabeza, se despide con la mano, paga con una tarjeta. **Fondo:** interior de un bar español, con barra y taburetes | Hecho |
 | 28 dic 2026 | Reserva: ideas de familia (la madre que llama, el táper, «¿ya comes bien?») | **Madre (6)**, personaje nuevo `madre`: unos 50 años, pelo castaño corto con volumen, gafas, chaqueta de punto mostaza y falda azul marino; sin careta. Quieta con las manos juntas, habla con una mano abierta, móvil al oído, ofrece un táper, señala con el dedo, brazos cruzados. **Fondo:** cocina de piso español, con azulejos y nevera, sin marcas | Pendiente |
 
-**28 dic 2026, 16:21 UTC · la madre y la cocina siguen sin dibujar.** `generate-image` de Canva falló 3 veces de 3 (1 la cocina, 2 la madre) con este error exacto:
-`Structured content does not match the tool's output schema: data must have required property 'jobId'`. No devuelve trabajo ni imagen, ni dice el
-motivo: puede ser el cupo de IA o un fallo del conector, no se sabe. Tampoco se sabe si esos intentos han gastado cupo. La red hacia
-`export-download.canva.com` sí responde. El lienzo no se ha tocado.
+**Cupo:** el gratuito de Canva se agotó el 28 dic 2026 (aquel día se hicieron 5 imágenes). Se renueva el día 1 de cada mes, a las 00:00 UTC. Hoja y fondo son una
+imagen cada uno. **Primero, lo que pide una idea concreta; lo de «Reserva», solo si sobra.** La descarga desde la nube ya está permitida.
