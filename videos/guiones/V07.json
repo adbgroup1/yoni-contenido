@@ -1,0 +1,386 @@
+{
+ "id": "V07",
+ "titulo": "Llueve y eres de cartón",
+ "serie": "Cartón",
+ "APUESTA": "Problema que solo tiene Yoni montado sobre un apuro de todos: rechazar por educación la ayuda que necesitas (patrón común del radar: se entiende en el primer segundo; R6, 26.500 me gusta). Se lo mandas al que sale sin paraguas porque «son cuatro gotas». Se quedan porque la cabeza se le va doblando a la vista y nadie dice nada.",
+ "fondo": "calle-lluvia",
+ "reparto": {
+  "yoni": "mojado",
+  "otro": "marta"
+ },
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/v07-marta.mp3",
+   "quien": "marta",
+   "voz": "Gala - Fresh, Energetic & Spontaneous",
+   "frases": [
+    [
+     "p1",
+     "¿Has venido sin paraguas?",
+     "amused, surprised"
+    ],
+    [
+     "p2",
+     "Aquí cabemos los dos. ¿Te tapo?",
+     "kind, casual"
+    ],
+    [
+     "p3",
+     "¡Anda! Si ya ha parado.",
+     "bright, cheerful"
+    ],
+    [
+     "p4",
+     "Que lo dejan para mañana. Por si llueve.",
+     "reading a message aloud, casual"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/v07-yoni.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "Son cuatro gotas.",
+     "dignified, confident"
+    ],
+    [
+     "y2",
+     "Cinco.",
+     "flat, slightly worried"
+    ],
+    [
+     "y3",
+     "Di que sí. Por favor, di que sí.",
+     "whispering, begging"
+    ],
+    [
+     "y4",
+     "¿Qué hace esa mano? ¿Por qué dice que no hace falta?",
+     "panicking, incredulous"
+    ],
+    [
+     "y5",
+     "Arrímate tú. Con disimulo.",
+     "scheming, quiet"
+    ],
+    [
+     "y6",
+     "Se ha apartado. Para dejarme sitio.",
+     "deadpan, disappointed"
+    ],
+    [
+     "y7",
+     "Tranquilo. No pierdas la cabeza.",
+     "calm, dignified, forced"
+    ],
+    [
+     "y8",
+     "Esto antes lo tenía arriba.",
+     "quiet, horrified"
+    ],
+    [
+     "y9",
+     "Ahora. Ahora para.",
+     "flat, bitter"
+    ],
+    [
+     "y10",
+     "Eran cuatro gotas.",
+     "dignified, crushed"
+    ]
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "musica": "travesura",
+   "yoniX": 290,
+   "otroX": 780,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "quieto",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "lluvia"
+    ]
+   ]
+  },
+  {
+   "voz": "y1",
+   "empuja": 1.12,
+   "otroX": 1150,
+   "otroDer": true,
+   "cam": "cara",
+   "yoni": "arriba",
+   "otro": "paraguas"
+  },
+  {
+   "voz": "y2",
+   "antes": 0.8,
+   "despues": 0.3,
+   "muda": true,
+   "empuja": 1.1,
+   "otroDer": true,
+   "cam": "ojo",
+   "yoni": "quieto",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "lluvia"
+    ],
+    [
+     0.6,
+     "toc",
+     -4
+    ]
+   ]
+  },
+  {
+   "voz": "p2",
+   "musica": "travesura",
+   "yoniX": 230,
+   "otroX": 800,
+   "otroDer": true,
+   "cam": "otro",
+   "yoni": "quieto",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ]
+  },
+  {
+   "voz": "y3",
+   "musica": "tension",
+   "yoniMov": "tiembla",
+   "empuja": 1.15,
+   "yoniX": 270,
+   "otroX": 1150,
+   "otroDer": true,
+   "cam": "cara",
+   "yoni": "encogido",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0.1,
+     "tictac"
+    ]
+   ]
+  },
+  {
+   "seg": 0.8,
+   "muda": true,
+   "empuja": 1.0,
+   "yoniX": 300,
+   "otroX": 820,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "arriba",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.12,
+     "alegre",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y4",
+   "musica": "tension",
+   "empuja": 1.12,
+   "yoniX": 440,
+   "otroX": 1250,
+   "otroDer": true,
+   "cam": "mano",
+   "yoni": "arriba",
+   "otro": "paraguas"
+  },
+  {
+   "voz": "y5",
+   "musica": "travesura",
+   "empuja": 1.05,
+   "yoniX": 350,
+   "otroX": 800,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "encogido",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "pasos"
+    ]
+   ]
+  },
+  {
+   "voz": "y6",
+   "antes": 0.6,
+   "muda": true,
+   "empuja": 1.08,
+   "yoniX": 330,
+   "otroX": 920,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "encogido",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "fuera"
+    ],
+    [
+     0.3,
+     "lluvia"
+    ]
+   ]
+  },
+  {
+   "voz": "y7",
+   "antes": 0.5,
+   "musica": "tension",
+   "empuja": 1.15,
+   "otroX": 1150,
+   "otroDer": true,
+   "cam": "cara",
+   "yoni": "doblada",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "papel",
+     -4
+    ]
+   ]
+  },
+  {
+   "seg": 1.1,
+   "muda": true,
+   "empuja": 1.0,
+   "yoniX": 300,
+   "otroX": 850,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "muy-doblada",
+   "otro": "paraguas",
+   "sfx": [
+    [
+     0,
+     "papel",
+     -4
+    ],
+    [
+     0.2,
+     "caida",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y8",
+   "yoniX": 350,
+   "muda": true,
+   "empuja": 1.15,
+   "otroX": 1150,
+   "otroDer": true,
+   "cam": "cara",
+   "yoni": "muy-doblada",
+   "otro": "paraguas"
+  },
+  {
+   "voz": "p3",
+   "musica": "travesura",
+   "yoniX": 300,
+   "otroX": 810,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "muy-doblada",
+   "otro": [
+    "quieta",
+    "habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y9",
+   "yoniX": 320,
+   "antes": 0.8,
+   "muda": true,
+   "empuja": 1.12,
+   "otroDer": true,
+   "cam": "ojo",
+   "yoni": "muy-doblada",
+   "otro": "quieta",
+   "sfx": [
+    [
+     0,
+     "grillos"
+    ]
+   ]
+  },
+  {
+   "voz": "p4",
+   "antes": 0.4,
+   "musica": "travesura",
+   "yoniX": 230,
+   "otroX": 810,
+   "otroDer": true,
+   "cam": "otro",
+   "yoni": "muy-doblada",
+   "otro": "movil",
+   "sfx": [
+    [
+     0,
+     "notificacion",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y10",
+   "antes": 1.0,
+   "despues": 0.4,
+   "muda": true,
+   "empuja": 1.12,
+   "yoniX": 300,
+   "otroX": 810,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "muy-doblada",
+   "otro": "movil",
+   "sfx": [
+    [
+     0.5,
+     "lluvia"
+    ],
+    [
+     1.4,
+     "triste",
+     -4
+    ]
+   ]
+  }
+ ]
+}

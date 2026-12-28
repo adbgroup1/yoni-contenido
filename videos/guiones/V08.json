@@ -1,0 +1,373 @@
+{
+ "id": "V08",
+ "titulo": "Tres «¿qué?» y te ríes",
+ "serie": "Por dentro",
+ "APUESTA": "Fingir que has oído (R5, 52.200 me gusta) en un solo apuro muy corto (R2, 19.800), con la voz interior de V01. Se lo mandas a quien asiente sin enterarse de nada. Se quedan para saber qué le estaban contando; cuando se entera, cada gesto de apoyo lo empeora y acaba con un trabajo que no es suyo.",
+ "fondo": "oficina",
+ "reparto": {
+  "yoni": "bar",
+  "otro": "jefe"
+ },
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/v08-jefe.mp3",
+   "quien": "jefe",
+   "voz": "Roger - Calm, Clear and Neutral",
+   "frases": [
+    [
+     "p1",
+     "Y eso es lo que ha pasado. ¿Qué opinas?",
+     "serious, confiding"
+    ],
+    [
+     "p2",
+     "¿Te hace gracia? Me han despedido.",
+     "hurt, serious"
+    ],
+    [
+     "p3",
+     "Entonces, ¿te parece bien?",
+     "hopeful, calm"
+    ],
+    [
+     "p4",
+     "Pues hecho. Desde mañana, lo mío es tuyo.",
+     "relieved, friendly"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/v08-yoni.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "No he oído nada.",
+     "flat, alarmed"
+    ],
+    [
+     "y2",
+     "Ya le he pedido que lo repita tres veces.",
+     "whispering, embarrassed"
+    ],
+    [
+     "y3",
+     "Una cuarta no se puede. Es de mala educación.",
+     "firm, dignified"
+    ],
+    [
+     "y4",
+     "Ríete. Reírse vale para todo.",
+     "optimistic, sure of himself"
+    ],
+    [
+     "y5",
+     "Eso sí lo he oído.",
+     "tiny, horrified"
+    ],
+    [
+     "y6",
+     "Un gesto de apoyo. Algo bonito.",
+     "desperate, scheming"
+    ],
+    [
+     "y7",
+     "Le he dado el visto bueno a su despido.",
+     "hollow, defeated"
+    ],
+    [
+     "y8",
+     "Di que no. No sabes ni de qué habla.",
+     "urgent, panicking"
+    ],
+    [
+     "y9",
+     "Pregúntale. Da igual que sea la cuarta.",
+     "resigned, brave"
+    ],
+    [
+     "y10",
+     "¿Qué?",
+     "tiny, lost"
+    ]
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "musica": "travesura",
+   "yoniX": 300,
+   "otroX": 820,
+   "otroDer": true,
+   "cam": "medio",
+   "yoni": "derrota",
+   "otro": "habla"
+  },
+  {
+   "voz": "y1",
+   "yoniX": 340,
+   "antes": 0.6,
+   "muda": true,
+   "empuja": 1.15,
+   "otroX": 1150,
+   "cam": "cara",
+   "yoni": "derrota",
+   "otro": "quieto",
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y2",
+   "yoniX": 310,
+   "musica": "tension",
+   "empuja": 1.12,
+   "contador": "¿QUÉ? x 3",
+   "cam": "ojo",
+   "yoni": "derrota",
+   "otro": "quieto",
+   "sfx": [
+    [
+     0.1,
+     "contador"
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y3",
+   "yoniX": 340,
+   "empuja": 1.15,
+   "otroX": 1150,
+   "cam": "cara",
+   "yoni": "derrota",
+   "otro": "quieto",
+   "sfx": [
+    [
+     0.1,
+     "tictac"
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y4",
+   "musica": "travesura",
+   "empuja": 1.1,
+   "yoniX": 300,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "rie",
+   "otro": "quieto",
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ],
+    [
+     0.3,
+     "alegre",
+     -5
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "seg": 1.0,
+   "yoniMov": "asiente",
+   "muda": true,
+   "empuja": 1.0,
+   "yoniX": 300,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "rie",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0.2,
+     "grillos"
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "p2",
+   "muda": true,
+   "yoniX": 230,
+   "otroX": 820,
+   "cam": "otro",
+   "yoni": "rie",
+   "otro": "cruzado",
+   "otroDer": true
+  },
+  {
+   "voz": "y5",
+   "antes": 0.8,
+   "muda": true,
+   "empuja": 1.15,
+   "sacude": 0.8,
+   "cam": "ojo",
+   "yoni": "rie",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0.8,
+     "golpe",
+     -5
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y6",
+   "musica": "tension",
+   "yoniMov": "tiembla",
+   "empuja": 1.15,
+   "otroX": 1150,
+   "cam": "cara",
+   "yoni": "cabeza",
+   "otro": "cruzado",
+   "otroDer": true
+  },
+  {
+   "seg": 0.8,
+   "muda": true,
+   "empuja": 1.0,
+   "yoniX": 300,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "asiente",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.12,
+     "alegre",
+     -5
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y7",
+   "muda": true,
+   "empuja": 1.12,
+   "otroX": 1150,
+   "cam": "cara",
+   "yoni": "asiente",
+   "otro": "cruzado",
+   "otroDer": true
+  },
+  {
+   "voz": "p3",
+   "musica": "travesura",
+   "yoniX": 230,
+   "otroX": 820,
+   "cam": "otro",
+   "yoni": "asiente",
+   "otro": "habla",
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y8",
+   "musica": "tension",
+   "yoniMov": "asiente",
+   "empuja": 1.15,
+   "yoniX": 300,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "asiente",
+   "otro": "quieto",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.9,
+     "muelle",
+     -5
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "p4",
+   "musica": "travesura",
+   "yoniX": 280,
+   "otroX": 830,
+   "cam": "medio",
+   "yoni": "asiente",
+   "otro": "papeles",
+   "sfx": [
+    [
+     0,
+     "papel",
+     -4
+    ]
+   ],
+   "otroDer": true
+  },
+  {
+   "voz": "y9",
+   "antes": 0.4,
+   "musica": "tension",
+   "empuja": 1.15,
+   "otroX": 1150,
+   "cam": "cara",
+   "yoni": "cabeza",
+   "otro": "papeles",
+   "otroDer": true
+  },
+  {
+   "voz": "y10",
+   "antes": 1.1,
+   "despues": 0.5,
+   "muda": true,
+   "empuja": 1.05,
+   "yoniX": 300,
+   "otroX": 820,
+   "contador": "¿QUÉ? x 4",
+   "cam": "medio",
+   "yoni": "derrota",
+   "otro": "pulgar",
+   "sfx": [
+    [
+     0,
+     "grillos"
+    ],
+    [
+     1.1,
+     "contador"
+    ],
+    [
+     1.4,
+     "triste",
+     -4
+    ]
+   ],
+   "otroDer": true
+  }
+ ]
+}
