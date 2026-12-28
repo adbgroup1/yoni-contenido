@@ -1,0 +1,410 @@
+{
+ "id": "V04",
+ "titulo": "Hazme una foto, solo una",
+ "serie": "Solo una",
+ "APUESTA": "Un favor pequeño que escala con contador: no saber decir que no (R6, 26.500 me gusta) y el amigo que todos tienen (R1, ~97.000). Se lo mandas al amigo que nunca sale bien en la primera. Se quedan para ver a cuántas llega y cuál elige; la que elige ya no existe y el contador vuelve a uno.",
+ "fondo": "calle-acera",
+ "fondoAncho": 1330,
+ "fondoY": -430,
+ "reparto": {
+  "yoni": "fiesta",
+  "otro": "colega"
+ },
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/v04-colega.mp3",
+   "quien": "colega",
+   "frases": [
+    [
+     "p1",
+     "¡Tío, hazme una foto! Solo una.",
+     "cheerful, asking a favour"
+    ],
+    [
+     "p2",
+     "Uy, salgo raro. Otra.",
+     "picky, casual"
+    ],
+    [
+     "p3",
+     "Ahora una natural. Que yo no me entere.",
+     "excited, bossy"
+    ],
+    [
+     "p4",
+     "¿Sabes qué? Me quedo con la primera.",
+     "relaxed, satisfied"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/v04-yoni.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "Una. Diez segundos y me voy.",
+     "confident, quick"
+    ],
+    [
+     "y2",
+     "Ha salido como es.",
+     "deadpan, dry"
+    ],
+    [
+     "y3",
+     "Foto cuarenta.",
+     "tired, flat"
+    ],
+    [
+     "y4",
+     "Dile que no. Que tienes prisa.",
+     "whispering, urgent"
+    ],
+    [
+     "y5",
+     "¿Por qué le estoy enseñando a posar?",
+     "panicking, incredulous"
+    ],
+    [
+     "y6",
+     "Memoria llena. He borrado mis vacaciones.",
+     "defeated, quiet"
+    ],
+    [
+     "y7",
+     "Foto trescientas doce.",
+     "exhausted, hollow"
+    ],
+    [
+     "y8",
+     "La primera la he borrado.",
+     "whispering, horrified"
+    ],
+    [
+     "y9",
+     "Foto uno.",
+     "resigned, flat"
+    ]
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "musica": "travesura",
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": [
+    "alegre",
+    "alegre-habla"
+   ]
+  },
+  {
+   "voz": "y1",
+   "empuja": 1.15,
+   "cam": "cara",
+   "yoni": "mira",
+   "otro": "alegre"
+  },
+  {
+   "seg": 0.6,
+   "empuja": 1.0,
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0.2,
+     "toc",
+     -4
+    ],
+    [
+     0.3,
+     "parpadeo"
+    ]
+   ]
+  },
+  {
+   "voz": "p2",
+   "cam": "otro",
+   "yoni": "mira",
+   "otro": [
+    "cruzado",
+    "cruzado-habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ]
+  },
+  {
+   "voz": "y2",
+   "antes": 0.4,
+   "muda": true,
+   "empuja": 1.12,
+   "cam": "cara",
+   "yoni": "mira",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ]
+  },
+  {
+   "seg": 0.55,
+   "musica": "tension",
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "abrazo",
+   "sfx": [
+    [
+     0.1,
+     "toc",
+     -4
+    ],
+    [
+     0.3,
+     "toc",
+     -4
+    ]
+   ]
+  },
+  {
+   "seg": 0.55,
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0.1,
+     "toc",
+     -4
+    ],
+    [
+     0.3,
+     "toc",
+     -4
+    ]
+   ]
+  },
+  {
+   "voz": "y3",
+   "empuja": 1.15,
+   "yoniX": 290,
+   "otroX": 850,
+   "cam": "mano",
+   "yoni": "ofrece",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0,
+     "toc",
+     -4
+    ],
+    [
+     0.2,
+     "contador"
+    ]
+   ]
+  },
+  {
+   "voz": "y4",
+   "empuja": 1.15,
+   "cam": "ojo",
+   "yoni": "nuca",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0.1,
+     "tictac"
+    ]
+   ]
+  },
+  {
+   "voz": "y5",
+   "antes": 0.6,
+   "muda": true,
+   "empuja": 1.12,
+   "yoniX": 285,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "abrazo",
+   "otro": "abrazo",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "p3",
+   "musica": "travesura",
+   "cam": "otro",
+   "yoni": "ofrece",
+   "otro": [
+    "cruzado",
+    "cruzado-habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ],
+   "yoniX": 250,
+   "otroX": 850
+  },
+  {
+   "seg": 0.6,
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0.05,
+     "toc",
+     -4
+    ],
+    [
+     0.2,
+     "toc",
+     -4
+    ],
+    [
+     0.35,
+     "toc",
+     -4
+    ],
+    [
+     0.5,
+     "toc",
+     -4
+    ]
+   ]
+  },
+  {
+   "voz": "y6",
+   "antes": 0.5,
+   "muda": true,
+   "empuja": 1.15,
+   "cam": "cara",
+   "yoni": "mira",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "vibra",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y7",
+   "yoniMov": "tiembla",
+   "musica": "tension",
+   "empuja": 1.12,
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0,
+     "toc",
+     -4
+    ],
+    [
+     0.2,
+     "contador"
+    ]
+   ]
+  },
+  {
+   "voz": "p4",
+   "musica": "travesura",
+   "antes": 0.25,
+   "cam": "otro",
+   "yoni": "mira",
+   "otro": [
+    "cruzado",
+    "cruzado-habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "alegre",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y8",
+   "antes": 1.0,
+   "muda": true,
+   "empuja": 1.2,
+   "sacude": 1.0,
+   "cam": "ojo",
+   "yoni": "mira",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     1.0,
+     "golpe",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y9",
+   "antes": 0.5,
+   "despues": 0.35,
+   "muda": true,
+   "empuja": 1.0,
+   "yoniX": 250,
+   "otroX": 850,
+   "cam": "medio",
+   "yoni": "ofrece",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ],
+    [
+     0.35,
+     "toc",
+     -4
+    ],
+    [
+     0.8,
+     "triste",
+     -4
+    ]
+   ]
+  }
+ ]
+}

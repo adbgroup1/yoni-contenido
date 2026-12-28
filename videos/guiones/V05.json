@@ -1,0 +1,310 @@
+{
+ "id": "V05",
+ "titulo": "Saludas y no era a ti",
+ "serie": "Por dentro",
+ "APUESTA": "Devolver un saludo que no era para ti (R3, ~7.000 me gusta: se entiende sin sonido y el arreglo es el chiste), con la voz interior de V01. Se lo mandas a quien le acaba de pasar. Se quedan porque cada excusa para la mano levantada es peor; cuando por fin le saludan a él, no contesta.",
+ "fondo": "calle-acera",
+ "fondoAncho": 1330,
+ "fondoY": -430,
+ "reparto": {
+  "yoni": "calle",
+  "otro": "colega"
+ },
+ "tomas": [
+  {
+   "archivo": "../media/voz-bruta/v05-colega.mp3",
+   "quien": "colega",
+   "frases": [
+    [
+     "p1",
+     "¡Ey! ¡Aquí, aquí!",
+     "shouting happily across the street"
+    ],
+    [
+     "p2",
+     "¡No, tú no! ¡El de detrás!",
+     "shouting, friendly"
+    ],
+    [
+     "p3",
+     "Oye, esa planta es mía.",
+     "puzzled, serious"
+    ],
+    [
+     "p4",
+     "¡Venga, hasta luego!",
+     "warm, cheerful"
+    ]
+   ]
+  },
+  {
+   "archivo": "../media/voz-bruta/v05-yoni.mp3",
+   "quien": "yoni",
+   "dentro": true,
+   "frases": [
+    [
+     "y1",
+     "Me saluda a mí. Qué majo.",
+     "pleased, warm"
+    ],
+    [
+     "y2",
+     "No era a mí.",
+     "flat, horrified"
+    ],
+    [
+     "y3",
+     "Baja la mano. Despacio. Que no se note.",
+     "whispering, urgent"
+    ],
+    [
+     "y4",
+     "¿Por qué no baja?",
+     "panicking"
+    ],
+    [
+     "y5",
+     "El móvil. Saludabas a alguien por el móvil.",
+     "quick, scheming"
+    ],
+    [
+     "y6",
+     "Nadie saluda por el móvil.",
+     "deadpan, defeated"
+    ],
+    [
+     "y7",
+     "A la planta. Estabas saludando a la planta.",
+     "desperate, convincing himself"
+    ],
+    [
+     "y8",
+     "Ahora saludo a desconocidos y robo plantas.",
+     "hollow, defeated"
+    ],
+    [
+     "y9",
+     "Esta vez no pico. Será a otro.",
+     "smug, confident"
+    ],
+    [
+     "y10",
+     "Era a mí.",
+     "tiny, crushed"
+    ]
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "voz": "p1",
+   "antes": 0.05,
+   "despues": 0.1,
+   "musica": "travesura",
+   "yoniX": 310,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "saluda",
+   "otro": [
+    "alegre",
+    "alegre-habla"
+   ]
+  },
+  {
+   "voz": "y1",
+   "empuja": 1.12,
+   "cam": "cara",
+   "yoni": "saluda",
+   "otro": "alegre",
+   "yoniX": 330
+  },
+  {
+   "voz": "p2",
+   "cam": "otro",
+   "yoni": "saluda",
+   "otro": [
+    "alegre",
+    "alegre-habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ],
+   "yoniX": 310,
+   "otroX": 850
+  },
+  {
+   "voz": "y2",
+   "antes": 0.9,
+   "muda": true,
+   "empuja": 1.15,
+   "cam": "ojo",
+   "yoni": "saluda",
+   "otro": "alegre",
+   "sfx": [
+    [
+     0,
+     "rayon",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y3",
+   "musica": "tension",
+   "empuja": 1.2,
+   "cam": "cara",
+   "yoni": "saluda",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0.1,
+     "tictac"
+    ]
+   ],
+   "yoniX": 330
+  },
+  {
+   "voz": "y4",
+   "yoniMov": "tiembla",
+   "empuja": 1.25,
+   "cam": "mano",
+   "yoni": "saluda",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "muelle",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y5",
+   "musica": "travesura",
+   "empuja": 1.12,
+   "yoniX": 310,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "movil",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "y6",
+   "antes": 0.6,
+   "muda": true,
+   "empuja": 1.12,
+   "cam": "cara",
+   "yoni": "movil",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "grillos"
+    ]
+   ]
+  },
+  {
+   "voz": "y7",
+   "musica": "tension",
+   "yoniMov": "tiembla",
+   "empuja": 1.2,
+   "yoniX": 310,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "planta",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "pop",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "p3",
+   "antes": 0.3,
+   "musica": "travesura",
+   "cam": "otro",
+   "yoni": "planta",
+   "otro": [
+    "cruzado",
+    "cruzado-habla"
+   ]
+  },
+  {
+   "voz": "y8",
+   "antes": 0.5,
+   "muda": true,
+   "empuja": 1.15,
+   "cam": "cara",
+   "yoni": "planta",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "golpe",
+     -5
+    ]
+   ]
+  },
+  {
+   "voz": "p4",
+   "musica": "travesura",
+   "yoniX": 310,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "quieto",
+   "otro": [
+    "alegre",
+    "alegre-habla"
+   ],
+   "sfx": [
+    [
+     0,
+     "entra"
+    ]
+   ]
+  },
+  {
+   "voz": "y9",
+   "empuja": 1.15,
+   "cam": "cara",
+   "yoni": "quieto",
+   "otro": "alegre"
+  },
+  {
+   "voz": "y10",
+   "antes": 1.2,
+   "despues": 0.4,
+   "muda": true,
+   "empuja": 1.12,
+   "yoniX": 310,
+   "otroX": 820,
+   "cam": "medio",
+   "yoni": "quieto",
+   "otro": "cruzado",
+   "sfx": [
+    [
+     0,
+     "grillos"
+    ],
+    [
+     1.5,
+     "triste",
+     -4
+    ]
+   ]
+  }
+ ]
+}
