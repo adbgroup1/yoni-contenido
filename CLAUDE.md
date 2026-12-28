@@ -22,5 +22,6 @@
 - **Metricool:** `blogId` **9292355**. Cualquier otra marca está prohibida.
 - **Render:** `cd videos && npm ci --no-audit --no-fund` y `sh scripts/render.sh <ID> 18`, que ya usa el Chromium de la nube. Si falta PIL,
   `pip install pillow`.
-- **Poses y fondos:** los dibuja el agente de dibujo con Canva (skill `yoni-dibujo`), los lunes. Los demás usan lo que hay en
+- **Poses y fondos:** los dibuja ChatGPT los lunes a las 06:30 (`.claude/skills/yoni-dibujo/CHATGPT.md`); a las 07:30, el agente de Canva
+  hace solo lo que siga `Pendiente`. Los demás usan lo que hay en
   `videos/public/sprites/` y `videos/public/fondos/`, y piden lo que falte en `investigacion/POSES.md`.
