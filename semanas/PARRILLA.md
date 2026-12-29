@@ -9,7 +9,7 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 | V03 | No sé cómo se llama y ya es tarde | Por dentro | Programado | 2026-12-31 14:00 | Metricool 487287211 |
 | V04 | Hazme una foto, solo una | Solo una | Programado | 2027-01-03 20:30 | Metricool 490293813 |
 | V05 | Saludas y no era a ti | Por dentro | Programado | 2027-01-05 20:30 | Metricool 490293917 |
-| V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Guion |  | 8/10 · guion |
+| V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Aprobado |  | 8/10 · 34,7 s · voces comprobadas |
 | V07 | Llueve y eres de cartón | Cartón | Guion |  | 8/10 · guion |
 | V08 | Tres «¿qué?» y te ríes | Por dentro | Guion |  | 8/10 · guion |
 

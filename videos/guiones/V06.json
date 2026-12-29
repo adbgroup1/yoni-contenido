@@ -5,7 +5,7 @@
  "APUESTA": "La respuesta automática que sale sola (R4, 3.400.000 me gusta) contra lo que piensa: la chapa es lo que escribe Yoni y la voz, la verdad. Se lo mandas al que siempre está «llegando». Se quedan porque cada mensaje es más falso que el anterior y no se ha movido del sofá; el giro es que el que le espera tampoco ha salido de casa.",
  "fondo": "salon",
  "fondoAncho": 1290,
- "fondoY": 20,
+ "fondoY": -35,
  "reparto": {
   "yoni": "base",
   "otro": "colega"
@@ -23,7 +23,7 @@
     ],
     [
      "p2",
-     "¿Por qué parada vas?",
+     "¿Y en qué parada estás ahora?",
      "curious, a bit suspicious"
     ],
     [
@@ -108,7 +108,7 @@
    "otro": "movil"
   },
   {
-   "yoniX": 530,
+   "yoniX": 600,
    "seg": 0.9,
    "empuja": 1.05,
    "contador": "YONI: YA SALGO",
@@ -163,7 +163,7 @@
    ]
   },
   {
-   "yoniX": 530,
+   "yoniX": 600,
    "seg": 0.9,
    "muda": true,
    "empuja": 1.05,
@@ -263,7 +263,7 @@
    ]
   },
   {
-   "yoniX": 530,
+   "yoniX": 600,
    "seg": 0.9,
    "musica": "travesura",
    "empuja": 1.05,
@@ -347,8 +347,8 @@
   {
    "voz": "y9",
    "muda": true,
-   "empuja": 1.12,
-   "yoniX": 230,
+   "empuja": 1.02,
+   "yoniX": 60,
    "otroX": 830,
    "antes": 0.3,
    "cam": "otro",
@@ -380,8 +380,8 @@
    "despues": 0.4,
    "muda": true,
    "empuja": 1.08,
-   "yoniX": 300,
-   "otroX": 830,
+   "yoniX": 385,
+   "otroX": 850,
    "contador": "LOS DOS: YA SALIMOS",
    "cam": "medio",
    "yoni": "sofa",
