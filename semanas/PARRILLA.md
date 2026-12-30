@@ -5,7 +5,7 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 | ID | Título | Serie | Estado | Fecha | Nota |
 |---|---|---|---|---|---|
 | V01 | ¿Te gusta cómo ha quedado? | Por dentro | Publicado | 2026-12-27 20:30 | Metricool 487287144 |
-| V02 | Adiós. (Y vamos en la misma dirección) | Por dentro | Programado | 2026-12-29 20:30 | Metricool 487287172 |
+| V02 | Adiós. (Y vamos en la misma dirección) | Por dentro | Publicado | 2026-12-29 20:30 | Metricool 487287172 |
 | V03 | No sé cómo se llama y ya es tarde | Por dentro | Programado | 2026-12-31 14:00 | Metricool 487287211 |
 | V04 | Hazme una foto, solo una | Solo una | Programado | 2027-01-03 20:30 | Metricool 490293813 |
 | V05 | Saludas y no era a ti | Por dentro | Programado | 2027-01-05 20:30 | Metricool 490293917 |
