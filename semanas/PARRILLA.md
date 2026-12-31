@@ -10,7 +10,7 @@ Estados: `Idea` → `Guion` → `Producción` → `Aprobado` → `Programado` �
 | V04 | Hazme una foto, solo una | Solo una | Programado | 2027-01-03 20:30 | Metricool 490293813 |
 | V05 | Saludas y no era a ti | Por dentro | Programado | 2027-01-05 20:30 | Metricool 490293917 |
 | V06 | «Ya salgo», desde el sofá | Lo que dice / lo que piensa | Programado | 2027-01-07 20:30 | Metricool 491519024 |
-| V07 | Llueve y eres de cartón | Cartón | Guion |  | 8/10 · guion |
+| V07 | Llueve y eres de cartón | Cartón | Guion |  | 8/10 · guion. Sin montar: ElevenLabs sin cupo (31 dic). Voz de Marta hecha; falta la de Yoni |
 | V08 | Tres «¿qué?» y te ríes | Por dentro | Guion |  | 8/10 · guion |
 
 ## Ideas del 28 dic 2026
